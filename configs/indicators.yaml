@@ -1,0 +1,16 @@
+forcing:
+  - rainfall_anomaly
+  - spi_chirps
+  - spi_gpm
+  - dry_spell
+
+state:
+  - smci
+  - mai
+
+response:
+  - ndvi
+  - evi
+  - vci
+  - vhi
+  - crop_cover
