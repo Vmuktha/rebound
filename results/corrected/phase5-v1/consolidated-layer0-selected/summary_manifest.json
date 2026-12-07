@@ -1,0 +1,25 @@
+{
+  "basins": [
+    "godavari",
+    "kaveri",
+    "krishna",
+    "mahanadi",
+    "narmada",
+    "sabarmati"
+  ],
+  "figure_path": "consolidated-layer0-selected/six_basin_layer0_stress_fraction.png",
+  "figure_sha256": "c696b2270eab8401d0b2c706f7121c7fdd0a94f005b128c08977aec171fd6156",
+  "status": "completed-layer0-summary-only",
+  "summary_path": "consolidated-layer0-selected/six_basin_layer0_summary.csv",
+  "summary_sha256": "887090ff135798e45158a7b3e8ce53d797ac99478f348b80d16a1f278340f0d7",
+  "unavailable_metrics": [
+    "rdi",
+    "srri",
+    "curvature",
+    "afri",
+    "ml_validation",
+    "stability",
+    "intervention",
+    "spi_validation"
+  ]
+}

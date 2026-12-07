@@ -1,0 +1,1109 @@
+{
+  "files": [
+    {
+      "basin": "godavari",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "rainfall",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 19.556323735281985,
+        "lat_min": 17.714777402836962,
+        "lon_max": 80.01294235652577,
+        "lon_min": 77.58749108940307
+      },
+      "coordinate_grid_ids": 1384,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "rainfall",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "rainfall": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 332160,
+      "rows": 332160,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "rainfall": "float64",
+        "system:index": "object"
+      },
+      "sha256": "618becbf3b5ffd59c4004ffcd817be00e503f756190b7e4a3f70e6c14d139c96",
+      "size_bytes": 127919853,
+      "source_path": "$REBOUND_RAW_ROOT/godavari/godavari_monthly_chirps_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "godavari",
+      "columns": [
+        "system:index",
+        "date",
+        "lst",
+        "mean",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 19.556323735281985,
+        "lat_min": 17.714777402836962,
+        "lon_max": 80.01294235652577,
+        "lon_min": 77.58749108940307
+      },
+      "coordinate_grid_ids": 1384,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "lst",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "lst": 8817,
+        "mean": 8817,
+        "system:index": 0
+      },
+      "raw_grid_ids": 332160,
+      "rows": 332160,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "lst": "float64",
+        "mean": "float64",
+        "system:index": "object"
+      },
+      "sha256": "9f5d7812cc028565657f99a8d958b4ba1c5d1fa7dd3a806b567566954660f238",
+      "size_bytes": 128399520,
+      "source_path": "$REBOUND_RAW_ROOT/godavari/godavari_monthly_lst_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "godavari",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "ndvi",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 19.556323735281985,
+        "lat_min": 17.714777402836962,
+        "lon_max": 80.01294235652577,
+        "lon_min": 77.58749108940307
+      },
+      "coordinate_grid_ids": 1384,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "ndvi",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 7,
+        "ndvi": 7,
+        "system:index": 0
+      },
+      "raw_grid_ids": 332160,
+      "rows": 332160,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "ndvi": "float64",
+        "system:index": "object"
+      },
+      "sha256": "b4f38fbceb3ccba1676383cd18b201d7ad55ebec20f6aac4d13768dbeaa65965",
+      "size_bytes": 126652913,
+      "source_path": "$REBOUND_RAW_ROOT/godavari/godavari_monthly_ndvi_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "godavari",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "soil_moisture",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 19.556323735281985,
+        "lat_min": 17.714777402836962,
+        "lon_max": 80.01294235652577,
+        "lon_min": 77.58749108940307
+      },
+      "coordinate_grid_ids": 1384,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "soil_moisture",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "soil_moisture": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 332160,
+      "rows": 332160,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "soil_moisture": "float64",
+        "system:index": "object"
+      },
+      "sha256": "682f551c93705e77517bf8b3d06c95bab2ca562fa317ff0a61ff7336a2cdfd9f",
+      "size_bytes": 128790646,
+      "source_path": "$REBOUND_RAW_ROOT/godavari/godavari_monthly_soil_moisture_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "kaveri",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "rainfall",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 13.537611331681187,
+        "lat_min": 10.124013252027007,
+        "lon_max": 79.83327929970187,
+        "lon_min": 75.47645017172218
+      },
+      "coordinate_grid_ids": 3463,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "rainfall",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "rainfall": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 831120,
+      "rows": 831120,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "rainfall": "float64",
+        "system:index": "object"
+      },
+      "sha256": "c2b74c1ddb8322c4990d0f014627337f856291df7c236a0118abf5d2886b0e48",
+      "size_bytes": 321001185,
+      "source_path": "$REBOUND_RAW_ROOT/kaveri/kaveri_monthly_chirps_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "kaveri",
+      "columns": [
+        "system:index",
+        "date",
+        "lst",
+        "mean",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 13.537611331681187,
+        "lat_min": 10.124013252027007,
+        "lon_max": 79.83327929970187,
+        "lon_min": 75.47645017172218
+      },
+      "coordinate_grid_ids": 3463,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "lst",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "lst": 18983,
+        "mean": 18983,
+        "system:index": 0
+      },
+      "raw_grid_ids": 831120,
+      "rows": 831120,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "lst": "float64",
+        "mean": "float64",
+        "system:index": "object"
+      },
+      "sha256": "0123f5dd111ed5c0a23f9405212060742af02bb50a15b17da737711f831e7bb8",
+      "size_bytes": 321829832,
+      "source_path": "$REBOUND_RAW_ROOT/kaveri/kaveri_monthly_lst_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "kaveri",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "ndvi",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 13.537611331681187,
+        "lat_min": 10.124013252027007,
+        "lon_max": 79.83327929970187,
+        "lon_min": 75.47645017172218
+      },
+      "coordinate_grid_ids": 3463,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "ndvi",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "ndvi": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 831120,
+      "rows": 831120,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "ndvi": "float64",
+        "system:index": "object"
+      },
+      "sha256": "e7556b67143b2e02add840594564a992afd7b8bfc1200ad334207eda383202e0",
+      "size_bytes": 317284763,
+      "source_path": "$REBOUND_RAW_ROOT/kaveri/kaveri_monthly_ndvi_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "kaveri",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "soil_moisture",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 13.537611331681187,
+        "lat_min": 10.124013252027007,
+        "lon_max": 79.83327929970187,
+        "lon_min": 75.47645017172218
+      },
+      "coordinate_grid_ids": 3463,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "soil_moisture",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 1920,
+        "soil_moisture": 1920,
+        "system:index": 0
+      },
+      "raw_grid_ids": 831120,
+      "rows": 831120,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "soil_moisture": "float64",
+        "system:index": "object"
+      },
+      "sha256": "2b2f83966cb85de9caa849e25b1953dc9072a6762ebf36abf0bb98dbd4975ec6",
+      "size_bytes": 322588666,
+      "source_path": "$REBOUND_RAW_ROOT/kaveri/kaveri_monthly_soil_moisture_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "krishna",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "rainfall",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 18.029187752278794,
+        "lat_min": 15.019831550478397,
+        "lon_max": 77.27308073996123,
+        "lon_min": 73.54507231086521
+      },
+      "coordinate_grid_ids": 2508,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "rainfall",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "rainfall": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 601920,
+      "rows": 601920,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "rainfall": "float64",
+        "system:index": "object"
+      },
+      "sha256": "9476a45552c01a59f591e75987e8e4320187236d3073a63c015a80a4f815e271",
+      "size_bytes": 229391641,
+      "source_path": "$REBOUND_RAW_ROOT/krishna/krishna_monthly_chirps_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "krishna",
+      "columns": [
+        "system:index",
+        "date",
+        "lst",
+        "mean",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 18.029187752278794,
+        "lat_min": 15.019831550478397,
+        "lon_max": 77.27308073996123,
+        "lon_min": 73.54507231086521
+      },
+      "coordinate_grid_ids": 2508,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "lst",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "lst": 21257,
+        "mean": 21257,
+        "system:index": 0
+      },
+      "raw_grid_ids": 601920,
+      "rows": 601920,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "lst": "float64",
+        "mean": "float64",
+        "system:index": "object"
+      },
+      "sha256": "20a75c7a333b4e48bab8101d15235c742613df5cc5d8b8a77cbea63a6db4d587",
+      "size_bytes": 232416624,
+      "source_path": "$REBOUND_RAW_ROOT/krishna/krishna_monthly_lst_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "krishna",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "ndvi",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 18.029187752278794,
+        "lat_min": 15.019831550478397,
+        "lon_max": 77.27308073996123,
+        "lon_min": 73.54507231086521
+      },
+      "coordinate_grid_ids": 2508,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "ndvi",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "ndvi": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 601920,
+      "rows": 601920,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "ndvi": "float64",
+        "system:index": "object"
+      },
+      "sha256": "29bd4f005fe599f939fef6ca69b77183d9e174d4ff1cb1eb8b220dcc0f28c547",
+      "size_bytes": 229648693,
+      "source_path": "$REBOUND_RAW_ROOT/krishna/krishna_monthly_ndvi_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "krishna",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "soil_moisture",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 18.029187752278794,
+        "lat_min": 15.019831550478397,
+        "lon_max": 77.27308073996123,
+        "lon_min": 73.54507231086521
+      },
+      "coordinate_grid_ids": 2508,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "soil_moisture",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "soil_moisture": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 601920,
+      "rows": 601920,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "soil_moisture": "float64",
+        "system:index": "object"
+      },
+      "sha256": "f6ee6cee9d97d10e212098a058e2becfd2dd7d284daf3502535a8ede61991def",
+      "size_bytes": 233335104,
+      "source_path": "$REBOUND_RAW_ROOT/krishna/krishna_monthly_soil_moisture_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "mahanadi",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "rainfall",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 20.903796661461264,
+        "lat_min": 19.24191338584015,
+        "lon_max": 84.2799399560935,
+        "lon_min": 82.0341517457947
+      },
+      "coordinate_grid_ids": 1102,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "rainfall",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "rainfall": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 264480,
+      "rows": 264480,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "rainfall": "float64",
+        "system:index": "object"
+      },
+      "sha256": "4cc96305a80fa6ae756468f2e992991c112f9e057d14128d8f36a7267498597c",
+      "size_bytes": 101895385,
+      "source_path": "$REBOUND_RAW_ROOT/mahanadi/mahanadi_monthly_chirps_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "mahanadi",
+      "columns": [
+        "system:index",
+        "date",
+        "lst",
+        "mean",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 20.903796661461264,
+        "lat_min": 19.24191338584015,
+        "lon_max": 84.2799399560935,
+        "lon_min": 82.0341517457947
+      },
+      "coordinate_grid_ids": 1102,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "lst",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "lst": 14682,
+        "mean": 14682,
+        "system:index": 0
+      },
+      "raw_grid_ids": 264480,
+      "rows": 264480,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "lst": "float64",
+        "mean": "float64",
+        "system:index": "object"
+      },
+      "sha256": "5c7e9a2c36164405ae236419bf51c0c75c2e6c319ae2fa9d0d9228193c2f93d6",
+      "size_bytes": 101863972,
+      "source_path": "$REBOUND_RAW_ROOT/mahanadi/mahanadi_monthly_lst_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "mahanadi",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "ndvi",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 20.903796661461264,
+        "lat_min": 19.24191338584015,
+        "lon_max": 84.2799399560935,
+        "lon_min": 82.0341517457947
+      },
+      "coordinate_grid_ids": 1102,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "ndvi",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "ndvi": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 264480,
+      "rows": 264480,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "ndvi": "float64",
+        "system:index": "object"
+      },
+      "sha256": "acb28765fc2ca97abd31a82bf6c2dd3614cde6a09e82afdc9d750709a7f7f87c",
+      "size_bytes": 100693469,
+      "source_path": "$REBOUND_RAW_ROOT/mahanadi/mahanadi_monthly_ndvi_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "mahanadi",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "soil_moisture",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 20.903796661461264,
+        "lat_min": 19.24191338584015,
+        "lon_max": 84.2799399560935,
+        "lon_min": 82.0341517457947
+      },
+      "coordinate_grid_ids": 1102,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "soil_moisture",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "soil_moisture": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 264480,
+      "rows": 264480,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "soil_moisture": "float64",
+        "system:index": "object"
+      },
+      "sha256": "0b0508a2c243a9f4f868fdb85da92a24b3c64464d60ee63af1e00f7cfc652ef4",
+      "size_bytes": 103846404,
+      "source_path": "$REBOUND_RAW_ROOT/mahanadi/mahanadi_monthly_soil_moisture_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "narmada",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "rainfall",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 23.77840557064373,
+        "lat_min": 21.397870067727,
+        "lon_max": 81.76465716055884,
+        "lon_min": 72.8264200835696
+      },
+      "coordinate_grid_ids": 4544,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "rainfall",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "rainfall": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 1090560,
+      "rows": 1090560,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "rainfall": "float64",
+        "system:index": "object"
+      },
+      "sha256": "fb479a6a85cdf17d5e713b7cdbeef86078dcdf346efc12ebca68d8413c06e621",
+      "size_bytes": 416189227,
+      "source_path": "$REBOUND_RAW_ROOT/narmada/narmada_monthly_chirps_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "narmada",
+      "columns": [
+        "system:index",
+        "date",
+        "lst",
+        "mean",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 23.77840557064373,
+        "lat_min": 21.397870067727,
+        "lon_max": 81.76465716055884,
+        "lon_min": 72.8264200835696
+      },
+      "coordinate_grid_ids": 4544,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "lst",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "lst": 44430,
+        "mean": 44430,
+        "system:index": 0
+      },
+      "raw_grid_ids": 1090560,
+      "rows": 1090560,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "lst": "float64",
+        "mean": "float64",
+        "system:index": "object"
+      },
+      "sha256": "1dd1d27b6f019df3df63a5cf25215c045c4fdb1b6dfaf3ec0f8e9109deba151f",
+      "size_bytes": 420723606,
+      "source_path": "$REBOUND_RAW_ROOT/narmada/narmada_monthly_lst_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "narmada",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "ndvi",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 23.77840557064373,
+        "lat_min": 21.397870067727,
+        "lon_max": 81.76465716055884,
+        "lon_min": 72.8264200835696
+      },
+      "coordinate_grid_ids": 4544,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "ndvi",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 28,
+        "ndvi": 28,
+        "system:index": 0
+      },
+      "raw_grid_ids": 1090560,
+      "rows": 1090560,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "ndvi": "float64",
+        "system:index": "object"
+      },
+      "sha256": "6c7a641151607abd760b0af8783aadfe181c0d4163080d43bf57bc37e95d6d52",
+      "size_bytes": 415709825,
+      "source_path": "$REBOUND_RAW_ROOT/narmada/narmada_monthly_ndvi_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "narmada",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "soil_moisture",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 23.77840557064373,
+        "lat_min": 21.397870067727,
+        "lon_max": 81.76465716055884,
+        "lon_min": 72.8264200835696
+      },
+      "coordinate_grid_ids": 4544,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "soil_moisture",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 5,
+        "soil_moisture": 5,
+        "system:index": 0
+      },
+      "raw_grid_ids": 1090560,
+      "rows": 1090560,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "soil_moisture": "float64",
+        "system:index": "object"
+      },
+      "sha256": "ea4d8a88935e60e147f5483fdf31d958e74f76690f56694822826354f17360f7",
+      "size_bytes": 428572680,
+      "source_path": "$REBOUND_RAW_ROOT/narmada/narmada_monthly_soil_moisture_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "sabarmati",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "rainfall",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 24.586889326351304,
+        "lat_min": 22.206353823434572,
+        "lon_max": 75.2967871148983,
+        "lon_min": 72.8713358477756
+      },
+      "coordinate_grid_ids": 1631,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "rainfall",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "rainfall": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 391440,
+      "rows": 391440,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "rainfall": "float64",
+        "system:index": "object"
+      },
+      "sha256": "d128ae4ba701aa824585da7f5912983e78754bbc96bb9b7b7726ecf8971742e1",
+      "size_bytes": 146857181,
+      "source_path": "$REBOUND_RAW_ROOT/sabarmati/sabarmati_monthly_chirps_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "sabarmati",
+      "columns": [
+        "system:index",
+        "date",
+        "lst",
+        "mean",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 24.586889326351304,
+        "lat_min": 22.206353823434572,
+        "lon_max": 75.2967871148983,
+        "lon_min": 72.8713358477756
+      },
+      "coordinate_grid_ids": 1631,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "lst",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "lst": 14409,
+        "mean": 14409,
+        "system:index": 0
+      },
+      "raw_grid_ids": 391440,
+      "rows": 391440,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "lst": "float64",
+        "mean": "float64",
+        "system:index": "object"
+      },
+      "sha256": "6f2cad88f4f2c78351eed947fe856399dcb010452f2fdf2cca56b261d39007fc",
+      "size_bytes": 151092344,
+      "source_path": "$REBOUND_RAW_ROOT/sabarmati/sabarmati_monthly_lst_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "sabarmati",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "ndvi",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 24.586889326351304,
+        "lat_min": 22.206353823434572,
+        "lon_max": 75.2967871148983,
+        "lon_min": 72.8713358477756
+      },
+      "coordinate_grid_ids": 1631,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "ndvi",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "ndvi": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 391440,
+      "rows": 391440,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "ndvi": "float64",
+        "system:index": "object"
+      },
+      "sha256": "307cf63f262d15a34d1e115ee33eea089ba3792ad9d9be43d9463be251440835",
+      "size_bytes": 149316165,
+      "source_path": "$REBOUND_RAW_ROOT/sabarmati/sabarmati_monthly_ndvi_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    },
+    {
+      "basin": "sabarmati",
+      "columns": [
+        "system:index",
+        "date",
+        "mean",
+        "soil_moisture",
+        ".geo"
+      ],
+      "coordinate_bounds": {
+        "lat_max": 24.586889326351304,
+        "lat_min": 22.206353823434572,
+        "lon_max": 75.2967871148983,
+        "lon_min": 72.8713358477756
+      },
+      "coordinate_grid_ids": 1631,
+      "date_max": "2020-12-01",
+      "date_min": "2001-01-01",
+      "distinct_dates": 240,
+      "duplicate_grid_date_records": 0,
+      "indicator": "soil_moisture",
+      "invalid_dates": 0,
+      "invalid_geometries": 0,
+      "mean_indicator_mismatches": 0,
+      "missing_values": {
+        ".geo": 0,
+        "date": 0,
+        "mean": 0,
+        "soil_moisture": 0,
+        "system:index": 0
+      },
+      "raw_grid_ids": 391440,
+      "rows": 391440,
+      "sampled_dtypes": {
+        ".geo": "object",
+        "date": "object",
+        "mean": "float64",
+        "soil_moisture": "float64",
+        "system:index": "object"
+      },
+      "sha256": "b3e9f2c20db4df13963abeffcb34c6ce19c7347fad78a3bab9ed05f7414cca6e",
+      "size_bytes": 153894100,
+      "source_path": "$REBOUND_RAW_ROOT/sabarmati/sabarmati_monthly_soil_moisture_grid.csv",
+      "source_representation": "monthly GEE polygon-grid export with per-polygon mean values",
+      "temporal_resolution": "monthly"
+    }
+  ],
+  "raw_root": "$REBOUND_RAW_ROOT"
+}

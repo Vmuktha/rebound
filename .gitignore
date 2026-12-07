@@ -1,0 +1,59 @@
+# Python bytecode, test, and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environments and machine-specific state
+.venv/
+venv/
+env/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Raw, externally obtained, and generated research data
+data/raw/
+data/external/
+data/intermediate/
+data/processed/
+data/preprocessed/**/*.csv
+*.nc
+*.nc4
+*.netcdf
+*.tif
+*.tiff
+*.h5
+*.hdf5
+
+# Generated analytical outputs; curated historical summaries belong only in
+# results/published/ and corrected releases belong in versioned result bundles.
+analysis/core/*.csv
+analysis/intervention/*.csv
+analysis/ml/*.csv
+results/corrected/*
+!results/corrected/README.md
+!results/corrected/phase5-v1/
+results/corrected/phase5-v1/*
+!results/corrected/phase5-v1/consolidated-layer0-selected/
+!results/corrected/phase5-v1/consolidated-layer0-selected/six_basin_layer0_summary.csv
+!results/corrected/phase5-v1/consolidated-layer0-selected/summary_manifest.json
+
+# Generated figures and local application state
+*.png
+*.pdf
+*.svg
+.streamlit/secrets.toml
+
+# Small, verified Phase 5 publication artifacts; all other generated outputs stay ignored.
+!results/corrected/phase5-v1/consolidated-layer0-selected/six_basin_layer0_stress_fraction.png
+
+# Generated package metadata
+*.egg-info/

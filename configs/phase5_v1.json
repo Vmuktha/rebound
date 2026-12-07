@@ -1,0 +1,18 @@
+{
+  "run_id": "phase5-v1",
+  "input_root": "results/corrected/phase4-six-basin-ingestion-v1",
+  "basins": ["narmada", "mahanadi", "sabarmati", "godavari", "krishna", "kaveri"],
+  "indicators": ["rainfall", "ndvi", "lst", "soil_moisture"],
+  "key_columns": ["basin", "grid_id", "date"],
+  "layer0": {
+    "seasonal_normalization": "per basin, grid_id, calendar month; sample standard deviation; denominator guard 1e-6",
+    "directions": {"rainfall": -1, "ndvi": -1, "lst": 1, "soil_moisture": -1},
+    "csi": "arithmetic mean of four directionally aligned z-scores",
+    "stress_threshold": 1.0,
+    "threshold_comparator": ">"
+  },
+  "events": {"stress_offset_months": 5, "recovery_window_months": 6},
+  "missingness_policy": "preserve union-aligned rows; calculate CSI only where all four indicators are observed; do not impute",
+  "seed": 42,
+  "blocked_layers": ["layer1_recovery", "srri", "curvature", "afri", "ml_validation", "stability", "intervention"]
+}

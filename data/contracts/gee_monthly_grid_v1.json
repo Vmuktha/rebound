@@ -1,0 +1,28 @@
+{
+  "contract_id": "rebound-gee-monthly-grid-v1",
+  "scope": "Original Google Earth Engine CSV exports; raw values are never modified.",
+  "basins": ["narmada", "mahanadi", "sabarmati", "godavari", "krishna", "kaveri"],
+  "indicators": {
+    "rainfall": {"filename_token": "monthly_chirps_grid", "value_column": "rainfall", "unit": "not documented in export"},
+    "ndvi": {"filename_token": "monthly_ndvi_grid", "value_column": "ndvi", "unit": "not documented in export"},
+    "lst": {"filename_token": "monthly_lst_grid", "value_column": "lst", "unit": "not documented in export"},
+    "soil_moisture": {"filename_token": "monthly_soil_moisture_grid", "value_column": "soil_moisture", "unit": "not documented in export"}
+  },
+  "raw_required_columns": {
+    "system:index": "string; source export identifier only, not canonical spatial identity",
+    "date": "ISO-8601 monthly observation date",
+    "mean": "numeric polygon mean; historical preprocessing uses this value",
+    ".geo": "GeoJSON Point or Polygon used to derive the historical geometry-reference coordinates"
+  },
+  "canonical_output_columns": {
+    "date": "YYYY-MM-DD string",
+    "lat": "float64 historical geometry-reference latitude",
+    "lon": "float64 historical geometry-reference longitude",
+    "grid_id": "historical geometry-reference latitude and longitude formatted to 8 decimal places",
+    "indicator": "float64 projection of raw mean"
+  },
+  "missingness_policy": "Fail on missing schema fields; preserve missing indicator values; drop invalid date or geometry rows only with counts recorded.",
+  "duplicate_policy": "Detect duplicate canonical (grid_id, date) records and fail downstream validation until resolved; ingestion does not deduplicate.",
+  "alignment_policy": "Downstream four-indicator merges must match canonical grid_id and date exactly; unmatched observations must be reported, not silently imputed.",
+  "spatial_note": "The legacy reference coordinate is an arithmetic mean of the full Polygon ring, including its closing coordinate. A true geometric-centroid correction requires a separately approved method change."
+}
