@@ -1,0 +1,10 @@
+pattern,v1_n,adjudication_n,match
+all_recovered,7137,7137,True
+none_recovered,349,349,True
+ndvi_only,346,346,True
+lst_only,345,345,True
+sm_only,726,726,True
+ndvi_lst,1786,1786,True
+ndvi_sm,1284,1284,True
+lst_sm,1150,1150,True
+TOTAL,13123,13123,True

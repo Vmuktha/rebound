@@ -52,6 +52,13 @@ results/corrected/phase5-v1/*
 *.svg
 .streamlit/secrets.toml
 
+# Recovery Memory scientific figures are part of the curated release bundle.
+!results/research_extensions/recovery_memory/implementation_v1/figures/*.png
+!results/research_extensions/recovery_memory/implementation_v1_1/figures/*.png
+
+# Local scratch reproductions of the Recovery Memory pipelines
+results/research_extensions/recovery_memory/_scratch/
+
 # Small, verified Phase 5 publication artifacts; all other generated outputs stay ignored.
 !results/corrected/phase5-v1/consolidated-layer0-selected/six_basin_layer0_stress_fraction.png
 

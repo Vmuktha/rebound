@@ -1,0 +1,8 @@
+summary,n,denominator_all3,pct,categories
+NDVI strictly earlier than both LST and SM,722,7137,0.10116295362197002,ndvi_lt_lst_lt_sm;ndvi_lt_sm_lt_lst
+NDVI tied for earliest (with LST or SM),2116,7137,0.2964831161552473,ndvi_lst_tie_before_sm;ndvi_sm_tie_before_lst
+SM strictly later than both NDVI and LST,577,7137,0.08084629396104806,lst_lt_ndvi_lt_sm;ndvi_lt_lst_lt_sm
+SM tied for latest (with NDVI or LST),536,7137,0.07510158329830462,lst_sm_tie_after_ndvi;ndvi_sm_tie_after_lst
+NDVI earlier than or tied with SM,3374,7137,0.4727476530755219,lst_sm_tie_after_ndvi;ndvi_lst_tie_before_sm;ndvi_lt_lst_lt_sm;ndvi_lt_sm_lt_lst;ndvi_sm_tie_after_lst;ndvi_sm_tie_before_lst
+All three indicators same month,1323,7137,0.1853720050441362,all_equal
+At least one tie (any two or all three),5192,7137,0.7274765307552192,all_equal;lst_sm_tie_after_ndvi;lst_sm_tie_before_ndvi;ndvi_lst_tie_after_sm;ndvi_lst_tie_before_sm;ndvi_sm_tie_after_lst;ndvi_sm_tie_before_lst

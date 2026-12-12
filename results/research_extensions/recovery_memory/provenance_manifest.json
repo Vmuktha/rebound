@@ -1,0 +1,589 @@
+{
+  "generated_utc": "2026-12-10T17:29:50.355097+00:00",
+  "task": "Prompt 1 feasibility assessment \u2014 Recovery Memory & Twin-Drought",
+  "status": "feasibility-only; no experiment implemented; no causal claim",
+  "repository_root": "/Users/vimuktha/Desktop/rebound-public",
+  "observation_period": {
+    "first": "2001-01-01",
+    "last": "2020-12-01",
+    "months": 240
+  },
+  "basins": [
+    "godavari",
+    "kaveri",
+    "krishna",
+    "narmada",
+    "sabarmati",
+    "mahanadi"
+  ],
+  "coverage": {
+    "godavari": "available-data",
+    "kaveri": "available-data (8 soil-moisture-incomplete grids excluded, not imputed)",
+    "krishna": "available-data",
+    "narmada": "available-data",
+    "sabarmati": "available-data",
+    "mahanadi": "limited-AOI pilot (1,102 grids)"
+  },
+  "policies": {
+    "no_imputation": "No missing indicator, baseline, event or outcome was imputed.",
+    "no_modification": "All corrected Layer 0/1/Stage 3/4/5 outputs were read-only. No baseline file was modified, deleted, renamed, moved or overwritten.",
+    "no_download": "No new dataset or external indicator was downloaded or assumed.",
+    "no_commit": "No commit, push or publication was performed.",
+    "no_causation": "This feasibility work makes no causal, tipping or irreversibility claim.",
+    "derived_fields": "All derived fields were created in-memory by compute_feasibility.py; none were written back to the corrected outputs."
+  },
+  "seeds_and_configs": {
+    "godavari": {
+      "seed": 7,
+      "config_sha256": "b056649dec44943a4968c063590905e92f438b61c9b8f9ce5bc224e491fd1539",
+      "run_id": "layer1-v2",
+      "input_sha256": "aa88e2fa6f7155b215cf2a45e6a33485b312bdebdc575ee68f8182569753518c"
+    },
+    "kaveri": {
+      "seed": 7,
+      "config_sha256": "b056649dec44943a4968c063590905e92f438b61c9b8f9ce5bc224e491fd1539",
+      "run_id": "layer1-v2",
+      "input_sha256": "714e5e9860912f73266eda84c67878190822537d3743a83fbca351c74b1984e1"
+    },
+    "krishna": {
+      "seed": 7,
+      "config_sha256": "b056649dec44943a4968c063590905e92f438b61c9b8f9ce5bc224e491fd1539",
+      "run_id": "layer1-v2",
+      "input_sha256": "6c674a76725cd3bdcc5b7fb219d8fa729fdacb5554feabf7460defa53cb23ecd"
+    },
+    "narmada": {
+      "seed": 7,
+      "config_sha256": "b056649dec44943a4968c063590905e92f438b61c9b8f9ce5bc224e491fd1539",
+      "run_id": "layer1-v2",
+      "input_sha256": "e5b037f61c10e6ce535e0cbf903b47431cd9c716b6d70a2f34481bc9a7887997"
+    },
+    "sabarmati": {
+      "seed": 7,
+      "config_sha256": "b056649dec44943a4968c063590905e92f438b61c9b8f9ce5bc224e491fd1539",
+      "run_id": "layer1-v2",
+      "input_sha256": "dff43a3031d9e3d204cd7bdb9aa721690e49272794d81b5a247e6e7541a4dd87"
+    },
+    "mahanadi": {
+      "seed": 7,
+      "config_sha256": "b056649dec44943a4968c063590905e92f438b61c9b8f9ce5bc224e491fd1539",
+      "run_id": "layer1-v2",
+      "input_sha256": "16346672d57bd98f0d74b8754a85263d7dc412cc8dbb34cff8a9239197bb9ab4"
+    }
+  },
+  "software": {
+    "python": "3.10.14",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6",
+    "platform": "macOS-14.5-arm64-arm-64bit"
+  },
+  "inputs": [
+    {
+      "path": "results/corrected/phase5-v1/godavari-layer0/godavari/layer0_stress_events.csv",
+      "role": "Layer 0 aligned/event panel (godavari)",
+      "bytes": 110424309,
+      "sha256": "aa88e2fa6f7155b215cf2a45e6a33485b312bdebdc575ee68f8182569753518c",
+      "note": "used for event stress severity max CSI"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/grid_month_recovery.csv",
+      "role": "Layer 1 grid-month recovery panel (godavari)",
+      "bytes": 145743225,
+      "sha256": "8b2e62cd59a4c31920deb5ad3a7e6702a2f5f36cfe11b9e4b5a693d9695b3d43",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/recovery_event_summary.csv",
+      "role": "Layer 1 event summary (long: 3 indicators) (godavari)",
+      "bytes": 4474075,
+      "sha256": "1bfb1dec06879d17d574e2825b983a28f2bdc9b928826bb0aee3917263af4407",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/basin_monthly_srri.csv",
+      "role": "Layer 1 basin monthly SRRI (godavari)",
+      "bytes": 46415,
+      "sha256": "36bd0864393ce0082ab40f4c2ec922b2de82bd22ca71678badf331c6bc6f96d2",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/indicator_diagnostics.csv",
+      "role": "Layer 1 indicator diagnostics (godavari)",
+      "bytes": 1675,
+      "sha256": "0798489a138f104ad1a9de3ab28cf58df88ad7cc1bd3fdf8a47e4545bde6aaa9",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/run_manifest.json",
+      "role": "Layer 1 run manifest / config hashes / seed (godavari)",
+      "bytes": 19381,
+      "sha256": "54d559dcac12b9e31cd6dd6317a20bdad4f9a1d119e0b5d96f382fec996cc70c",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/SCIENTIFIC_CHOICES.md",
+      "role": "Layer 1 scientific choices (godavari)",
+      "bytes": 4269,
+      "sha256": "df4d52ae0996c224bb762aa91948ce6af2a48d1d1280029341c4572c32a35a2e",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/phase5-v1/kaveri-layer0/kaveri/layer0_stress_events.csv",
+      "role": "Layer 0 aligned/event panel (kaveri)",
+      "bytes": 276583780,
+      "sha256": "714e5e9860912f73266eda84c67878190822537d3743a83fbca351c74b1984e1",
+      "note": "used for event stress severity max CSI"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/grid_month_recovery.csv",
+      "role": "Layer 1 grid-month recovery panel (kaveri)",
+      "bytes": 364468618,
+      "sha256": "4f4841870e7ba815324df1f09cff620e648f8cae27dad2f0ef778fa538a58ee6",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/recovery_event_summary.csv",
+      "role": "Layer 1 event summary (long: 3 indicators) (kaveri)",
+      "bytes": 10254013,
+      "sha256": "7d2af7e8e4eb3625671438f86baecc06fc20fb6b7725d1659b20eb7011a1403a",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/basin_monthly_srri.csv",
+      "role": "Layer 1 basin monthly SRRI (kaveri)",
+      "bytes": 52585,
+      "sha256": "9971282b6cb98f908a09c9945ea7271244d6103b4fa2b9c7af7c9a1692bfa466",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/indicator_diagnostics.csv",
+      "role": "Layer 1 indicator diagnostics (kaveri)",
+      "bytes": 1706,
+      "sha256": "fe8f02b36307de38fb3acdbdb15072e79ddc62b566fb09a1089a61f42c2dcea0",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/run_manifest.json",
+      "role": "Layer 1 run manifest / config hashes / seed (kaveri)",
+      "bytes": 27389,
+      "sha256": "ed30b9f84a73d58235706aaa4d535badde75efcf36300a799eaac6eb377820ca",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/SCIENTIFIC_CHOICES.md",
+      "role": "Layer 1 scientific choices (kaveri)",
+      "bytes": 4267,
+      "sha256": "f1dadd22e5107c40d1274f93c6c3ab6816b8a36d64c456f2bd6fee64386cc01b",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/phase5-v1/krishna-layer0/krishna/layer0_stress_events.csv",
+      "role": "Layer 0 aligned/event panel (krishna)",
+      "bytes": 196356163,
+      "sha256": "6c674a76725cd3bdcc5b7fb219d8fa729fdacb5554feabf7460defa53cb23ecd",
+      "note": "used for event stress severity max CSI"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/grid_month_recovery.csv",
+      "role": "Layer 1 grid-month recovery panel (krishna)",
+      "bytes": 261664985,
+      "sha256": "afd260f26c1b2a3866e2494421ee24a82de2e3d6cb91dc32d1ab155b0bed305f",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/recovery_event_summary.csv",
+      "role": "Layer 1 event summary (long: 3 indicators) (krishna)",
+      "bytes": 7643222,
+      "sha256": "4a3d7af383617c60c404908c77c27516125ad7da0b718c61dd05f86fcd1055fc",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/basin_monthly_srri.csv",
+      "role": "Layer 1 basin monthly SRRI (krishna)",
+      "bytes": 46334,
+      "sha256": "22b7b71ac6b798ab1f00fa3ebe2a1e7bd9bcc1b6461bcc865efae3e65e581f12",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/indicator_diagnostics.csv",
+      "role": "Layer 1 indicator diagnostics (krishna)",
+      "bytes": 1685,
+      "sha256": "01b66bcb0411c7f0499964e57a211a8af0a8e9936a1623308a77642445063758",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/run_manifest.json",
+      "role": "Layer 1 run manifest / config hashes / seed (krishna)",
+      "bytes": 23942,
+      "sha256": "945851a0aefe04ea04d083299e3bb9fc5acc85949c9d3803bfb3d809ec301e17",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/SCIENTIFIC_CHOICES.md",
+      "role": "Layer 1 scientific choices (krishna)",
+      "bytes": 4268,
+      "sha256": "dcd5552468fa1378f3d994803e6c6f8956ee7a77902c1283e28de9dec3c62dbf",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/phase5-v1/narmada-layer0-rerun/narmada/layer0_stress_events.csv",
+      "role": "Layer 0 aligned/event panel (narmada)",
+      "bytes": 354205054,
+      "sha256": "e5b037f61c10e6ce535e0cbf903b47431cd9c716b6d70a2f34481bc9a7887997",
+      "note": "used for event stress severity max CSI"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/grid_month_recovery.csv",
+      "role": "Layer 1 grid-month recovery panel (narmada)",
+      "bytes": 477259529,
+      "sha256": "bdf894c69dd922fd49aba24818e0248ffe34399dd958df88330c2ce309541c0a",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/recovery_event_summary.csv",
+      "role": "Layer 1 event summary (long: 3 indicators) (narmada)",
+      "bytes": 14235464,
+      "sha256": "f5cf60cbd875298be1459c489458e71ef63c533e3278e973b01e37c52c410536",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/basin_monthly_srri.csv",
+      "role": "Layer 1 basin monthly SRRI (narmada)",
+      "bytes": 50096,
+      "sha256": "1eb22b106674f85e1debf228ed002fe8a85af20ecf437c54b165d681ddeecc3d",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/indicator_diagnostics.csv",
+      "role": "Layer 1 indicator diagnostics (narmada)",
+      "bytes": 1713,
+      "sha256": "938329dd4dce484660e76c05b55eaf877b8873921a70067b52f5c3ad814b0269",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/run_manifest.json",
+      "role": "Layer 1 run manifest / config hashes / seed (narmada)",
+      "bytes": 31586,
+      "sha256": "b7e362b8401165e85465cf2fa48fdd9e2951481276fee58b46ec0f0551ae5a35",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/SCIENTIFIC_CHOICES.md",
+      "role": "Layer 1 scientific choices (narmada)",
+      "bytes": 4268,
+      "sha256": "1ccd0ed59ec9f4649400456331b4878b98b17b298507658e426fd0a562e0db8c",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/phase5-v1/sabarmati-layer0/sabarmati/layer0_stress_events.csv",
+      "role": "Layer 0 aligned/event panel (sabarmati)",
+      "bytes": 127063224,
+      "sha256": "dff43a3031d9e3d204cd7bdb9aa721690e49272794d81b5a247e6e7541a4dd87",
+      "note": "used for event stress severity max CSI"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/grid_month_recovery.csv",
+      "role": "Layer 1 grid-month recovery panel (sabarmati)",
+      "bytes": 171875987,
+      "sha256": "4a20d1bea4c7e6d3955a222a80d82ed5ac3446cf2cbb1fdb5a7965427a920202",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/recovery_event_summary.csv",
+      "role": "Layer 1 event summary (long: 3 indicators) (sabarmati)",
+      "bytes": 3526242,
+      "sha256": "aa70642d85d8047dd901e42af1b45765bce93bb50168353a08908c34b13d72e3",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/basin_monthly_srri.csv",
+      "role": "Layer 1 basin monthly SRRI (sabarmati)",
+      "bytes": 37666,
+      "sha256": "a222c205bec559a87473d51e02618551b447421983205ded132f701ed7e9dbcb",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/indicator_diagnostics.csv",
+      "role": "Layer 1 indicator diagnostics (sabarmati)",
+      "bytes": 1671,
+      "sha256": "b36502fff8c1d8ca6e61f4ea6e54b533b731c8c3fdd84cb8820183295a95f1e1",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/run_manifest.json",
+      "role": "Layer 1 run manifest / config hashes / seed (sabarmati)",
+      "bytes": 20530,
+      "sha256": "22c5f78c52fad9300fcc93d5f6d8b14ddd7ad14d4e5295e604a5f84cb4ee23e7",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/SCIENTIFIC_CHOICES.md",
+      "role": "Layer 1 scientific choices (sabarmati)",
+      "bytes": 4270,
+      "sha256": "1776f90aeca4259dc4644759748fd10b7b09162de91521f9e31a61be003a1223",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/phase5-v1/mahanadi-layer0-rerun/mahanadi/layer0_stress_events.csv",
+      "role": "Layer 0 aligned/event panel (mahanadi)",
+      "bytes": 85513789,
+      "sha256": "16346672d57bd98f0d74b8754a85263d7dc412cc8dbb34cff8a9239197bb9ab4",
+      "note": "used for event stress severity max CSI"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/grid_month_recovery.csv",
+      "role": "Layer 1 grid-month recovery panel (mahanadi)",
+      "bytes": 115076947,
+      "sha256": "9a7e82ab51e763b9cbcbcad1f65ee178bbc11063f64f081e5043af76063d8878",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/recovery_event_summary.csv",
+      "role": "Layer 1 event summary (long: 3 indicators) (mahanadi)",
+      "bytes": 3635110,
+      "sha256": "5d9aca01927084d86ad4a333c8ad5d145fef818d31849a74f852d4d9ba9732d3",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/basin_monthly_srri.csv",
+      "role": "Layer 1 basin monthly SRRI (mahanadi)",
+      "bytes": 39442,
+      "sha256": "53913d1c4e2c8e1db8a6605f7d8bdd97f47c7f2f3d4f2b9717ca7a0ea7eca325",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/indicator_diagnostics.csv",
+      "role": "Layer 1 indicator diagnostics (mahanadi)",
+      "bytes": 1671,
+      "sha256": "eefbb51d5f41c90a75b2346e40c00c50443a8022613284de008f99fd1548a6a8",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/run_manifest.json",
+      "role": "Layer 1 run manifest / config hashes / seed (mahanadi)",
+      "bytes": 18607,
+      "sha256": "afc3f1ffa5b019476c7613abe6ec137273f1b3c6f6dd813e78077666123c8c33",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/SCIENTIFIC_CHOICES.md",
+      "role": "Layer 1 scientific choices (mahanadi)",
+      "bytes": 4269,
+      "sha256": "da0761ae4de876fba859595700a62a6e3561549a8c088bd592de4752393a2cee",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/stage3-v2-final/stage3_grid_features.csv",
+      "role": "Stage 3 grid features",
+      "bytes": 7411060,
+      "sha256": "f91e201bae0cf5acd9ffcc02147f0715328e37bba3db7f5130be933d68697e29",
+      "note": "covariates; outcome-derived features flagged in report"
+    },
+    {
+      "path": "results/corrected/stage4-v2-final/missingness_coverage.csv",
+      "role": "Stage 4 coverage",
+      "bytes": 713,
+      "sha256": "d37722d0db80acca627226f2873f157ac2aac1fee122db146b0ee72c12b66e55",
+      "note": "observed grid-month totals"
+    },
+    {
+      "path": "results/corrected/stage5-v2-final/stage5_basin_comparison.csv",
+      "role": "Stage 5 basin comparison",
+      "bytes": 3769,
+      "sha256": "3271a105b0bb73c1115a35d7952957179905a70ae510c5a2ee3a577f7608c849",
+      "note": "descriptive context"
+    },
+    {
+      "path": "results/corrected/stage4-v2-final/stage4_manifest.json",
+      "role": "Stage 4 manifest",
+      "bytes": 7200,
+      "sha256": "d037b788dd2cefd06a6b1d62389d7b23d86d4790de101c78d8315f671b88cb98",
+      "note": ""
+    },
+    {
+      "path": "results/corrected/stage5-v2-final/stage5_manifest.json",
+      "role": "Stage 5 manifest",
+      "bytes": 3608,
+      "sha256": "16d6a5123145c76972b34af81892f8e0eb4a35ef457bf6db3cca7ca62d1bf7f3",
+      "note": ""
+    }
+  ],
+  "outputs": [
+    {
+      "path": "results/research_extensions/recovery_memory/analysis_specification.md",
+      "role": "documentation",
+      "bytes": 19717,
+      "sha256": "0a7fdb38f5af9b66703cb42032b0c98f09ab0056a3c29a63f4c4df6e03c9d431",
+      "note": "analysis_specification.md"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/data_dictionary.md",
+      "role": "documentation",
+      "bytes": 17625,
+      "sha256": "63bc7d67de6866c19ec965f437c7259ec8d2aadc27a29b05f128cdb27c854c6e",
+      "note": "data_dictionary.md"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/balance_smd.csv",
+      "role": "diagnostic table",
+      "bytes": 7782,
+      "sha256": "a49710ced8a8d1cab31d9bdca4161dbc07f4421eec1dcece1a66ca8a8154eedb",
+      "note": "feasibility_diagnostics/balance_smd.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/compute_feasibility.py",
+      "role": "reproduction script",
+      "bytes": 49923,
+      "sha256": "a49febe9873a95c63248fffd5ae2c0f75568ccc443774a8b793a7487926937db",
+      "note": "feasibility_diagnostics/compute_feasibility.py"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/continuous_exposure_support.csv",
+      "role": "diagnostic table",
+      "bytes": 1459,
+      "sha256": "fc12e186ea124264154e7704e26a0c1c043241c5015a1b0d78a48f1d2ba6456f",
+      "note": "feasibility_diagnostics/continuous_exposure_support.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/data_integrity_checks.csv",
+      "role": "diagnostic table",
+      "bytes": 1674,
+      "sha256": "823869dc755f790be2ac3d25867fb896f082b9ec359dbda029afea785dee4954",
+      "note": "feasibility_diagnostics/data_integrity_checks.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/descriptive_outcomes_by_D.csv",
+      "role": "diagnostic table",
+      "bytes": 3925,
+      "sha256": "878dcf646006847ea8c208fcb8872ebfb63b9f7ea8befb994a7e35ef3aa3d415",
+      "note": "feasibility_diagnostics/descriptive_outcomes_by_D.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/detectability_mdd.csv",
+      "role": "diagnostic table",
+      "bytes": 992,
+      "sha256": "bf448dfe079748b1c8458e92a4f571f722babd5217e3e3e16f84faf6ff412b61",
+      "note": "feasibility_diagnostics/detectability_mdd.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/event_status_censoring.csv",
+      "role": "diagnostic table",
+      "bytes": 4529,
+      "sha256": "b9c6a875749650aa0c9b2a100c82bc307312100167d625f604b3cb6824f6f9cc",
+      "note": "feasibility_diagnostics/event_status_censoring.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/experiment_a_matching_support.csv",
+      "role": "diagnostic table",
+      "bytes": 924,
+      "sha256": "d5d2c11922c0c47e0f63fdd879c100beb7188b6da7d9f96bf7539bac99006631",
+      "note": "feasibility_diagnostics/experiment_a_matching_support.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/experiment_b_recovery_gap.csv",
+      "role": "diagnostic table",
+      "bytes": 1011,
+      "sha256": "39222e78b7802a3ec47db016a9d2f27ef0f09fdbb5ec0c10bccbfcbec16940fe",
+      "note": "feasibility_diagnostics/experiment_b_recovery_gap.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/experiment_c_support.csv",
+      "role": "diagnostic table",
+      "bytes": 1490,
+      "sha256": "475698783e1b0555cf6aef5d5501410e9fa5c5a6a53bceab92adf9f97ad86321",
+      "note": "feasibility_diagnostics/experiment_c_support.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/experiment_d_validation_design.csv",
+      "role": "diagnostic table",
+      "bytes": 706,
+      "sha256": "582be371fe3736ff39581ac7d16b7f7f022dc1f57efd357b95b327f2835402d0",
+      "note": "feasibility_diagnostics/experiment_d_validation_design.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/exposure_definition_sensitivity.csv",
+      "role": "diagnostic table",
+      "bytes": 7974,
+      "sha256": "065db6932ccd0326df83406017d78394b8c17f5e97224934e89f73c2dbd04850",
+      "note": "feasibility_diagnostics/exposure_definition_sensitivity.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/indicator_discordance.csv",
+      "role": "diagnostic table",
+      "bytes": 2357,
+      "sha256": "24ed1e1f810a553aaaf11139415b768ec7937fc9ce0efdfc3b68586451515734",
+      "note": "feasibility_diagnostics/indicator_discordance.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/indicator_outcomes.csv",
+      "role": "diagnostic table",
+      "bytes": 2118,
+      "sha256": "caf9551d3db0139bbaf86ef7055bb8e9fb967c1ea0ed5fd0f1ff1e1db8eada29",
+      "note": "feasibility_diagnostics/indicator_outcomes.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/key_numbers.json",
+      "role": "machine-readable summary",
+      "bytes": 763,
+      "sha256": "40cf2588f4e9beb61d7c1ebcb54b3daaca56106a11a6f92551e92976c3e73b0a",
+      "note": "feasibility_diagnostics/key_numbers.json"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/make_provenance.py",
+      "role": "reproduction script",
+      "bytes": 7366,
+      "sha256": "fb703268d14705227369af3d94170cda7fb82ce9b6eb4d41dfe2e2fe0906e2dd",
+      "note": "feasibility_diagnostics/make_provenance.py"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/recovery_time_gap_distribution.csv",
+      "role": "diagnostic table",
+      "bytes": 1305,
+      "sha256": "104493c994dab2bde6222b2e02e12c822ec5a11e4fa5dff374e5f8bdc89a37e9",
+      "note": "feasibility_diagnostics/recovery_time_gap_distribution.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/sample_size_waterfall.csv",
+      "role": "diagnostic table",
+      "bytes": 1067,
+      "sha256": "5ff7d5171c79e9988b285652bd2913c096fb0b2951c444e20cedf4127319e89f",
+      "note": "feasibility_diagnostics/sample_size_waterfall.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/severity_support_grid.csv",
+      "role": "diagnostic table",
+      "bytes": 2397,
+      "sha256": "a7e9189fc204bd39d05c42d0c22d3c51f4bf310587556a78cc2503b651d6149f",
+      "note": "feasibility_diagnostics/severity_support_grid.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_diagnostics/temporal_counts.csv",
+      "role": "diagnostic table",
+      "bytes": 3095,
+      "sha256": "0c120d9f730e9c27132323c75f640b6e3d26b71ab702b7f7930aff928684063d",
+      "note": "feasibility_diagnostics/temporal_counts.csv"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_report.md",
+      "role": "documentation",
+      "bytes": 31594,
+      "sha256": "76ea74f39a36017adda8adaee99e69835df5768b4dfe38d03e07beb6427dc784",
+      "note": "feasibility_report.md"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/sample_size_and_coverage.csv",
+      "role": "diagnostic table",
+      "bytes": 2447,
+      "sha256": "03025ff2e63aa3185d979b486629ceeb7dc178fa6641dae8a5582d52a5809510",
+      "note": "sample_size_and_coverage.csv"
+    }
+  ],
+  "reproduction_command": ".venv/bin/python results/research_extensions/recovery_memory/feasibility_diagnostics/compute_feasibility.py",
+  "notes": [
+    "grid_id is not globally unique across basins; all joins key by (basin, grid_id).",
+    "Layer 1 event summary is long format with exactly three indicator rows per event.",
+    "The grid-month panel is complete-case: observation_available==1 implies all three indicators are present.",
+    "Composite recovery_failure is near-saturated (96.6-98.8%) and is not used as a primary outcome.",
+    "Stage 3 AFRI/lambda_r/srri/failure_frequency are outcome-derived and are not clean pre-event controls.",
+    "The provenance_manifest.json file itself is excluded from the outputs hash list to avoid a self-reference."
+  ]
+}

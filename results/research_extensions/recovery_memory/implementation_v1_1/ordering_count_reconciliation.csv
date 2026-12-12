@@ -1,0 +1,9 @@
+check,expected,observed,match
+all_three_ordering_total,7137,7137,True
+all_three_distinct_categories,13,13,True
+godavari_ordering_total,799,799,True
+kaveri_ordering_total,2610,2610,True
+krishna_ordering_total,1330,1330,True
+narmada_ordering_total,1344,1344,True
+sabarmati_ordering_total,844,844,True
+mahanadi_ordering_total,210,210,True

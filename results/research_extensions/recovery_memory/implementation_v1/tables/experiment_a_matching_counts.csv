@@ -1,0 +1,8 @@
+basin,eligible_events,D1_events,D0_events,unique_grids_eligible,grids_with_both_levels,within_pairs,within_unique_exposed_events,within_unique_exposed_grids,within_D1_with_candidate,within_D1_feasibility_grid_upper_bound,between_pairs,between_unique_exposed_events,between_unique_exposed_grids,between_unmatched_D1,between_unmatched_no_stratum,between_unmatched_caliper_exhausted,between_matched_pct_D1,between_caliper_SD,within_caliper_SD
+godavari,1400,274,1126,818,155,36,36,35,37,42,244,244,214,30,0,30,0.8905109489051095,0.25,0.25
+kaveri,4686,688,3998,2367,436,144,144,143,145,149,686,686,602,2,1,1,0.997093023255814,0.25,0.25
+krishna,2518,401,2117,1474,235,71,71,68,72,68,387,387,357,14,0,14,0.9650872817955112,0.25,0.25
+narmada,2621,540,2081,1767,262,73,73,73,74,76,528,528,482,12,0,12,0.9777777777777777,0.25,0.25
+sabarmati,1444,169,1275,785,92,36,36,36,39,38,161,161,142,8,0,8,0.9526627218934911,0.25,0.25
+mahanadi,454,31,423,320,12,3,3,3,3,3,25,25,25,6,6,0,0.8064516129032258,0.25,0.25
+POOLED,13123,2103,11020,7531,1192,363,363,358,370,376,2031,2031,1822,72,7,65,0.9657631954350927,0.25,0.25

@@ -1,0 +1,30 @@
+{
+  "schema_version": "recovery-memory-provenance-sidecar-v1",
+  "generated_utc": "2026-12-12T18:40:13.081192+00:00",
+  "description": "Path-independent release-facing provenance metadata for the archived Recovery Memory manifests. The archived files are unchanged.",
+  "repository_root_token": "<REPO_ROOT>",
+  "archived_manifests": [
+    {
+      "path": "results/research_extensions/recovery_memory/implementation_v1/sha256_manifest.json",
+      "sha256": "94617cb7aabce7e6b1f827de57e9b1f2b265919aa5e7eed1540d67a9ef5fbd9e",
+      "bytes": 14033,
+      "absolute_path_field": "root",
+      "normalized_value": "<REPO_ROOT>",
+      "modified": false
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/provenance_manifest.json",
+      "sha256": "5fd01159ed12a3a0018383b97dc2bf8eb29d9ccef5b6b495dcdd80ee4af2163d",
+      "bytes": 25096,
+      "absolute_path_field": "repository_root",
+      "normalized_value": "<REPO_ROOT>",
+      "modified": false
+    }
+  ],
+  "normalization_rule": "Replace the recorded absolute build/workspace root with the literal token <REPO_ROOT>. No other field is changed.",
+  "policy": [
+    "The archived manifests remain byte-identical; their SHA-256 values are recorded here.",
+    "This sidecar is additional metadata, not a replacement for the archived manifests or their hash chain.",
+    "Do not rewrite the archived files to remove the original absolute path; that would break the v1 to v1.1 input hash chain."
+  ]
+}

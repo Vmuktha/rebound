@@ -158,6 +158,65 @@ python -m rebound.pipeline.cli phase5-layer0 \
 
 Each execution records provenance information, including input and output checksums, configuration details, and software versions. Use a new output directory for every run.
 
+## Recovery Memory extension
+
+The `feature/recovery-memory-release` bundle adds the Recovery Memory &
+Twin-Drought extension: a reproducible analysis of whether the recovery outcome
+of the immediately preceding drought is associated with recovery from the next
+drought, on the same grid and across matched grids.
+
+The extension reconstructs **102,294** grid events, of which **13,123** are
+eligible (2,103 D1 prior non-recovery events and 11,020 D0 prior recovery
+events). It forms **363** within-grid and **2,031** between-grid matched pairs
+under a 0.25 SD severity caliper.
+
+Verified associational estimates for NDVI recovery completion:
+
+| Comparison | Risk difference | 95% CI |
+|---|---:|---:|
+| Within-grid | **+0.2231** | 0.1621, 0.2841 |
+| Between-grid | **−0.0266** | −0.0497, −0.0005 |
+| Preferred all-pairs | **+0.0034** | −0.0221, 0.0290 |
+
+These are observational associations, not causal effects. The within-grid
+result is estimated on a selected, unbalanced sample; the between-grid result
+compares different locations; the all-pairs set mixes both designs.
+
+Full design, provenance, limitations and reproduction instructions:
+[`docs/RECOVERY_MEMORY.md`](docs/RECOVERY_MEMORY.md).
+
+Large Layer 0/Layer 1/Stage 3 inputs are distributed outside ordinary Git
+history. Verify a repository that already contains the five feasibility
+documents with:
+
+```bash
+python scripts/verify_recovery_memory_inputs.py \
+  --root . \
+  --manifest docs/recovery_memory_inputs_manifest.json
+```
+
+Verify the external bundle from its root with:
+
+```bash
+python verify_recovery_memory_inputs.py \
+  --root . \
+  --manifest external_inputs_manifest.json
+
+shasum -a 256 -c SHA256SUMS
+```
+
+Run the extension into fresh scratch directories (the archived bundles are never
+overwritten):
+
+```bash
+python -m rebound.research_extensions.recovery_memory.release_cli v1 \
+  --output-dir results/research_extensions/recovery_memory/_scratch/v1
+
+python -m rebound.research_extensions.recovery_memory.release_cli v1.1 \
+  --v1-dir results/research_extensions/recovery_memory/implementation_v1 \
+  --output-dir results/research_extensions/recovery_memory/_scratch/v1_1
+```
+
 ## Tests and dashboard
 
 Run the automated test suite:

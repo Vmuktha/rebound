@@ -1,0 +1,313 @@
+{
+  "schema_version": "recovery-memory-inputs-v1",
+  "generated_utc": "2026-12-12T18:28:33.593058+00:00",
+  "description": "Complete input manifest for the REBOUND Recovery Memory v1/v1.1 pipelines. Hashes are the values recorded by implementation_v1/sha256_manifest.json, which was verified 30/30 during the provenance audit.",
+  "source_manifest": "results/research_extensions/recovery_memory/implementation_v1/sha256_manifest.json",
+  "total_bytes": 2737652710,
+  "external_bytes": 2737556231,
+  "hosting_status": "PENDING: the 25 external input files are not in ordinary Git history. Publish them as a versioned release asset bundle with this manifest and verify them using scripts/verify_recovery_memory_inputs.py.",
+  "regeneration": "Regenerate Layer 0 with `python -m rebound.pipeline.cli phase5-layer0`, Layer 1 v2 with `python scripts/run_layer1_v2_final.py --config configs/layer1_v2.json`, and Stage 3 with `python scripts/run_stage3_v2_final.py`. Raw external GEE/IMD inputs are not part of this repository.",
+  "expected_root": "repository root (paths are relative to it)",
+  "inputs": [
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/grid_month_recovery.csv",
+      "bytes": 145743225,
+      "sha256": "8b2e62cd59a4c31920deb5ad3a7e6702a2f5f36cfe11b9e4b5a693d9695b3d43",
+      "dataset_id": "layer1_grid_month_recovery",
+      "dataset_label": "REBOUND Layer 1 v2 grid-month recovery output (corrected research run)",
+      "role": "Event reconstruction, recovery timing, trajectories and outcome derivation",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/recovery_event_summary.csv",
+      "bytes": 4474075,
+      "sha256": "1bfb1dec06879d17d574e2825b983a28f2bdc9b928826bb0aee3917263af4407",
+      "dataset_id": "layer1_recovery_event_summary",
+      "dataset_label": "REBOUND Layer 1 v2 per-event recovery summary (corrected research run)",
+      "role": "Stress-event identity, assessability and per-indicator recovery status",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/godavari/run_manifest.json",
+      "bytes": 19381,
+      "sha256": "54d559dcac12b9e31cd6dd6317a20bdad4f9a1d119e0b5d96f382fec996cc70c",
+      "dataset_id": "layer1_run_manifest",
+      "dataset_label": "REBOUND Layer 1 v2 run manifest (corrected research run)",
+      "role": "Records the Layer 0 input path and the exact code/config provenance",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/grid_month_recovery.csv",
+      "bytes": 364468618,
+      "sha256": "4f4841870e7ba815324df1f09cff620e648f8cae27dad2f0ef778fa538a58ee6",
+      "dataset_id": "layer1_grid_month_recovery",
+      "dataset_label": "REBOUND Layer 1 v2 grid-month recovery output (corrected research run)",
+      "role": "Event reconstruction, recovery timing, trajectories and outcome derivation",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/recovery_event_summary.csv",
+      "bytes": 10254013,
+      "sha256": "7d2af7e8e4eb3625671438f86baecc06fc20fb6b7725d1659b20eb7011a1403a",
+      "dataset_id": "layer1_recovery_event_summary",
+      "dataset_label": "REBOUND Layer 1 v2 per-event recovery summary (corrected research run)",
+      "role": "Stress-event identity, assessability and per-indicator recovery status",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/kaveri/run_manifest.json",
+      "bytes": 27389,
+      "sha256": "ed30b9f84a73d58235706aaa4d535badde75efcf36300a799eaac6eb377820ca",
+      "dataset_id": "layer1_run_manifest",
+      "dataset_label": "REBOUND Layer 1 v2 run manifest (corrected research run)",
+      "role": "Records the Layer 0 input path and the exact code/config provenance",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/grid_month_recovery.csv",
+      "bytes": 261664985,
+      "sha256": "afd260f26c1b2a3866e2494421ee24a82de2e3d6cb91dc32d1ab155b0bed305f",
+      "dataset_id": "layer1_grid_month_recovery",
+      "dataset_label": "REBOUND Layer 1 v2 grid-month recovery output (corrected research run)",
+      "role": "Event reconstruction, recovery timing, trajectories and outcome derivation",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/recovery_event_summary.csv",
+      "bytes": 7643222,
+      "sha256": "4a3d7af383617c60c404908c77c27516125ad7da0b718c61dd05f86fcd1055fc",
+      "dataset_id": "layer1_recovery_event_summary",
+      "dataset_label": "REBOUND Layer 1 v2 per-event recovery summary (corrected research run)",
+      "role": "Stress-event identity, assessability and per-indicator recovery status",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/krishna/run_manifest.json",
+      "bytes": 23942,
+      "sha256": "945851a0aefe04ea04d083299e3bb9fc5acc85949c9d3803bfb3d809ec301e17",
+      "dataset_id": "layer1_run_manifest",
+      "dataset_label": "REBOUND Layer 1 v2 run manifest (corrected research run)",
+      "role": "Records the Layer 0 input path and the exact code/config provenance",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/grid_month_recovery.csv",
+      "bytes": 115076947,
+      "sha256": "9a7e82ab51e763b9cbcbcad1f65ee178bbc11063f64f081e5043af76063d8878",
+      "dataset_id": "layer1_grid_month_recovery",
+      "dataset_label": "REBOUND Layer 1 v2 grid-month recovery output (corrected research run)",
+      "role": "Event reconstruction, recovery timing, trajectories and outcome derivation",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/recovery_event_summary.csv",
+      "bytes": 3635110,
+      "sha256": "5d9aca01927084d86ad4a333c8ad5d145fef818d31849a74f852d4d9ba9732d3",
+      "dataset_id": "layer1_recovery_event_summary",
+      "dataset_label": "REBOUND Layer 1 v2 per-event recovery summary (corrected research run)",
+      "role": "Stress-event identity, assessability and per-indicator recovery status",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/mahanadi-pilot/run_manifest.json",
+      "bytes": 18607,
+      "sha256": "afc3f1ffa5b019476c7613abe6ec137273f1b3c6f6dd813e78077666123c8c33",
+      "dataset_id": "layer1_run_manifest",
+      "dataset_label": "REBOUND Layer 1 v2 run manifest (corrected research run)",
+      "role": "Records the Layer 0 input path and the exact code/config provenance",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/grid_month_recovery.csv",
+      "bytes": 477259529,
+      "sha256": "bdf894c69dd922fd49aba24818e0248ffe34399dd958df88330c2ce309541c0a",
+      "dataset_id": "layer1_grid_month_recovery",
+      "dataset_label": "REBOUND Layer 1 v2 grid-month recovery output (corrected research run)",
+      "role": "Event reconstruction, recovery timing, trajectories and outcome derivation",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/recovery_event_summary.csv",
+      "bytes": 14235464,
+      "sha256": "f5cf60cbd875298be1459c489458e71ef63c533e3278e973b01e37c52c410536",
+      "dataset_id": "layer1_recovery_event_summary",
+      "dataset_label": "REBOUND Layer 1 v2 per-event recovery summary (corrected research run)",
+      "role": "Stress-event identity, assessability and per-indicator recovery status",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/narmada/run_manifest.json",
+      "bytes": 31586,
+      "sha256": "b7e362b8401165e85465cf2fa48fdd9e2951481276fee58b46ec0f0551ae5a35",
+      "dataset_id": "layer1_run_manifest",
+      "dataset_label": "REBOUND Layer 1 v2 run manifest (corrected research run)",
+      "role": "Records the Layer 0 input path and the exact code/config provenance",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/grid_month_recovery.csv",
+      "bytes": 171875987,
+      "sha256": "4a20d1bea4c7e6d3955a222a80d82ed5ac3446cf2cbb1fdb5a7965427a920202",
+      "dataset_id": "layer1_grid_month_recovery",
+      "dataset_label": "REBOUND Layer 1 v2 grid-month recovery output (corrected research run)",
+      "role": "Event reconstruction, recovery timing, trajectories and outcome derivation",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/recovery_event_summary.csv",
+      "bytes": 3526242,
+      "sha256": "aa70642d85d8047dd901e42af1b45765bce93bb50168353a08908c34b13d72e3",
+      "dataset_id": "layer1_recovery_event_summary",
+      "dataset_label": "REBOUND Layer 1 v2 per-event recovery summary (corrected research run)",
+      "role": "Stress-event identity, assessability and per-indicator recovery status",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/layer1-v2-final/sabarmati/run_manifest.json",
+      "bytes": 20530,
+      "sha256": "22c5f78c52fad9300fcc93d5f6d8b14ddd7ad14d4e5295e604a5f84cb4ee23e7",
+      "dataset_id": "layer1_run_manifest",
+      "dataset_label": "REBOUND Layer 1 v2 run manifest (corrected research run)",
+      "role": "Records the Layer 0 input path and the exact code/config provenance",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/phase5-v1/godavari-layer0/godavari/layer0_stress_events.csv",
+      "bytes": 110424309,
+      "sha256": "aa88e2fa6f7155b215cf2a45e6a33485b312bdebdc575ee68f8182569753518c",
+      "dataset_id": "phase5_layer0_stress_events",
+      "dataset_label": "REBOUND Phase 5 Layer 0 stress-event output (corrected research run)",
+      "role": "Layer 0 stress-event input consumed by the Layer 1 v2 runner",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/phase5-v1/kaveri-layer0/kaveri/layer0_stress_events.csv",
+      "bytes": 276583780,
+      "sha256": "714e5e9860912f73266eda84c67878190822537d3743a83fbca351c74b1984e1",
+      "dataset_id": "phase5_layer0_stress_events",
+      "dataset_label": "REBOUND Phase 5 Layer 0 stress-event output (corrected research run)",
+      "role": "Layer 0 stress-event input consumed by the Layer 1 v2 runner",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/phase5-v1/krishna-layer0/krishna/layer0_stress_events.csv",
+      "bytes": 196356163,
+      "sha256": "6c674a76725cd3bdcc5b7fb219d8fa729fdacb5554feabf7460defa53cb23ecd",
+      "dataset_id": "phase5_layer0_stress_events",
+      "dataset_label": "REBOUND Phase 5 Layer 0 stress-event output (corrected research run)",
+      "role": "Layer 0 stress-event input consumed by the Layer 1 v2 runner",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/phase5-v1/mahanadi-layer0-rerun/mahanadi/layer0_stress_events.csv",
+      "bytes": 85513789,
+      "sha256": "16346672d57bd98f0d74b8754a85263d7dc412cc8dbb34cff8a9239197bb9ab4",
+      "dataset_id": "phase5_layer0_stress_events",
+      "dataset_label": "REBOUND Phase 5 Layer 0 stress-event output (corrected research run)",
+      "role": "Layer 0 stress-event input consumed by the Layer 1 v2 runner",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/phase5-v1/narmada-layer0-rerun/narmada/layer0_stress_events.csv",
+      "bytes": 354205054,
+      "sha256": "e5b037f61c10e6ce535e0cbf903b47431cd9c716b6d70a2f34481bc9a7887997",
+      "dataset_id": "phase5_layer0_stress_events",
+      "dataset_label": "REBOUND Phase 5 Layer 0 stress-event output (corrected research run)",
+      "role": "Layer 0 stress-event input consumed by the Layer 1 v2 runner",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/phase5-v1/sabarmati-layer0/sabarmati/layer0_stress_events.csv",
+      "bytes": 127063224,
+      "sha256": "dff43a3031d9e3d204cd7bdb9aa721690e49272794d81b5a247e6e7541a4dd87",
+      "dataset_id": "phase5_layer0_stress_events",
+      "dataset_label": "REBOUND Phase 5 Layer 0 stress-event output (corrected research run)",
+      "role": "Layer 0 stress-event input consumed by the Layer 1 v2 runner",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/corrected/stage3-v2-final/stage3_grid_features.csv",
+      "bytes": 7411060,
+      "sha256": "f91e201bae0cf5acd9ffcc02147f0715328e37bba3db7f5130be933d68697e29",
+      "dataset_id": "stage3_grid_features",
+      "dataset_label": "REBOUND Stage 3 grid features derived from Layer 1 v2",
+      "role": "Grid coordinates (basin, grid_id, lat, lon) merged into the event table",
+      "required": true,
+      "location_type": "external_release_asset"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/analysis_specification.md",
+      "bytes": 19717,
+      "sha256": "0a7fdb38f5af9b66703cb42032b0c98f09ab0056a3c29a63f4c4df6e03c9d431",
+      "dataset_id": "recovery_memory_feasibility_document",
+      "dataset_label": "Frozen Recovery Memory feasibility package",
+      "role": "Pre-specified design, data dictionary, feasibility report and provenance",
+      "required": true,
+      "location_type": "repository"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/data_dictionary.md",
+      "bytes": 17625,
+      "sha256": "63bc7d67de6866c19ec965f437c7259ec8d2aadc27a29b05f128cdb27c854c6e",
+      "dataset_id": "recovery_memory_feasibility_document",
+      "dataset_label": "Frozen Recovery Memory feasibility package",
+      "role": "Pre-specified design, data dictionary, feasibility report and provenance",
+      "required": true,
+      "location_type": "repository"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/feasibility_report.md",
+      "bytes": 31594,
+      "sha256": "76ea74f39a36017adda8adaee99e69835df5768b4dfe38d03e07beb6427dc784",
+      "dataset_id": "recovery_memory_feasibility_document",
+      "dataset_label": "Frozen Recovery Memory feasibility package",
+      "role": "Pre-specified design, data dictionary, feasibility report and provenance",
+      "required": true,
+      "location_type": "repository"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/provenance_manifest.json",
+      "bytes": 25096,
+      "sha256": "5fd01159ed12a3a0018383b97dc2bf8eb29d9ccef5b6b495dcdd80ee4af2163d",
+      "dataset_id": "recovery_memory_feasibility_document",
+      "dataset_label": "Frozen Recovery Memory feasibility package",
+      "role": "Pre-specified design, data dictionary, feasibility report and provenance",
+      "required": true,
+      "location_type": "repository"
+    },
+    {
+      "path": "results/research_extensions/recovery_memory/sample_size_and_coverage.csv",
+      "bytes": 2447,
+      "sha256": "03025ff2e63aa3185d979b486629ceeb7dc178fa6641dae8a5582d52a5809510",
+      "dataset_id": "recovery_memory_feasibility_document",
+      "dataset_label": "Frozen Recovery Memory feasibility package",
+      "role": "Pre-specified design, data dictionary, feasibility report and provenance",
+      "required": true,
+      "location_type": "repository"
+    }
+  ]
+}

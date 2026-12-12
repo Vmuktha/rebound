@@ -1,0 +1,7 @@
+quantity,v1,reproduced,match,interpretation
+discrete_time_hazard_or,1.9976187478303389,1.9976187478303389,True,"Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+ci_low,1.637934768176556,1.6379347681765561,True,"Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+ci_high,2.4362879030437123,2.4362879030437123,True,"Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+n_pairs_complete,363.0,363.0,True,"Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+censored_exposed,54.0,54.0,True,"Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+censored_control,135.0,135.0,True,"Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."

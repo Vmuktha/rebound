@@ -1,0 +1,27 @@
+{
+  "generated_utc": "2026-12-10T17:29:40.490850+00:00",
+  "python": "3.10.14",
+  "pandas": "2.3.3",
+  "numpy": "2.2.6",
+  "platform": "macOS-14.5-arm64-arm-64bit",
+  "total_grid_events": 102294,
+  "total_assessable_events": 37963,
+  "total_prior_known_events": 29096,
+  "eligible_events": 13123,
+  "eligible_D1": 2103,
+  "eligible_D0": 11020,
+  "D_prevalence": 0.16025299093195153,
+  "D_continuous_prior_max_srri_available": 13123,
+  "all3_recovery_time_events": 7137,
+  "phase_space_candidates": 7137,
+  "within_grid_both_level_blocks": 1192,
+  "between_grid_caliper_supported_D1": 2102,
+  "temporal_train_2012": 6827,
+  "temporal_test_2012": 6296,
+  "basins": 6,
+  "observation_period": [
+    "2001-01-01",
+    "2020-12-01"
+  ],
+  "integrity_review_count": 0
+}

@@ -1,0 +1,4 @@
+test,n_total,n_train,n_test,baseline_auc,placebo_auc,delta_auc,interpretation
+future_event_severity_placebo,4223,2784,1439,0.497281627221747,0.4958052149668916,-0.001476412254855397,should be near null; future severity is not a cause of current recovery
+next_event_D_leakage_positive_control,4223,2784,1439,0.497281627221747,1.0,0.5027183727782529,NOT a valid placebo: next D is mechanically 1 - current NDVI recovery; strong performance confirms the leakage channel
+prior2_historical_comparison,4205,1572,2633,0.5212253193960511,0.5225770218228498,0.0013517024267987177,temporal-specificity check: a distant prior state should be weaker than the immediately preceding state

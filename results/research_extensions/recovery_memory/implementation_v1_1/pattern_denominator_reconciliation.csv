@@ -1,0 +1,5 @@
+quantity,n,note
+eligible_events_all_three_flags_observed,13123,denominator for the eight mutually exclusive patterns
+all_three_recovered_subset,7137,"the 7,137 all-three-recovery-time set; equals the all_recovered pattern"
+not_all_three_recovered,5986,"the other seven patterns; not part of the 7,137 all-three set"
+pattern_sum,13123,"must equal eligible events, not 7,137"

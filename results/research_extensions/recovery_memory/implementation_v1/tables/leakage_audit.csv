@@ -1,0 +1,12 @@
+feature,source,availability,role
+D,immediately preceding event,strictly before current stress start,primary predictor
+prior_max_srri,preceding event recovery window,before current stress start,secondary exposure
+S_z,current event stress months,"current event, before recovery window",primary predictor
+stress_duration_months,current event boundaries,known at stress end,control
+gap_months,prior window end to current start,before current event,control
+pre12_obs,12 months before current start,before current event,control
+pre_*_aligned,12 months before current start,before current event,control
+month_start,current event calendar month,known at event start,season control
+max_srri / recovery flags,current recovery window,outcome,OUTCOME - never a predictor
+AFRI / lambda_r / grid SRRI,Stage 3 aggregates of recovery outcomes,outcome-derived,EXCLUDED from primary models
+next_D,next event's inherited state,mechanically depends on current outcome,leakage positive control only

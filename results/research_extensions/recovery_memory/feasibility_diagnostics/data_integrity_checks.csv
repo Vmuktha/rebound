@@ -1,0 +1,18 @@
+check,value,expected,status,scope,note
+grid_event_keys_unique,0.0,0.0,pass,master event table,
+indicator_rows_per_event_all_3,1.0,1.0,pass,event summary long format,
+stress_start_identical_across_indicators,1.0,1.0,pass,event summary long format,
+stress_end_identical_across_indicators,1.0,1.0,pass,event summary long format,all-missing values encoded as MISSING; events without a stress end are consistent across indicators
+recovery_window_identical_across_indicators,1.0,1.0,pass,event summary long format,all-missing values encoded as MISSING; events without a window are consistent across indicators
+stress_start_monotonic_by_event_id,1.0,1.0,pass,per basin/grid,
+prior_window_end_before_current_start,1.0,1.0,pass,eligible events,
+observation_available_implies_complete_triple,1.0,1.0,pass,complete grid-month panel,
+recovery_window_rows_observed,1.0,1.0,pass,complete grid-month panel,
+recovery_window_rows_complete_triple,1.0,1.0,pass,complete grid-month panel,complete-case panel: an observed month carries all three indicators
+srri_available_in_window,0.9976101256051079,0.99,pass,complete grid-month panel,"missing RRM baseline propagates to NaN by policy; 0.99 is a data-quality gate, not a claim of complete SRRI"
+srri_equals_mean_rdi_max_abs_error,3.552713678800501e-15,0.0,pass,complete grid-month panel,
+recovery_time_within_2_to_6_months,1.0,1.0,pass,events with a recovery time,
+recovery_time_matches_recovery_achieved_mismatches,0.0,0.0,pass,sum over three indicators,
+eligible_events_with_D_known,1.0,1.0,pass,eligible events,
+eligible_events_with_severity_known,1.0,1.0,pass,eligible events,
+stage3_covariate_merge_coverage,1.0,1.0,pass,eligible events,

@@ -1,0 +1,8 @@
+basin,eligible,D1,D0,completion_outcome_available,time_outcome_available_ndvi,time_outcome_censored_ndvi,within_grid_both_levels,within_grid_events_in_both_levels,within_grid_D1_events,within_grid_D1_within_caliper,between_grid_D1_with_caliper_candidate,between_grid_caliper_pct,median_candidate_controls,exact_cell_D1_with_support,exact_cell_pct
+godavari,1400,274,1126,1400,1028,372,155,435,185,42,273,0.9963503649635036,230.0,274.0,1.0
+kaveri,4686,688,3998,4686,3911,775,436,1258,492,149,688,1.0,941.0,687.0,0.998546511627907
+krishna,2518,401,2117,2518,1967,551,235,636,258,68,401,1.0,446.0,401.0,1.0
+narmada,2621,540,2081,2621,1962,659,262,659,288,76,540,1.0,432.5,540.0,1.0
+sabarmati,1444,169,1275,1444,1323,121,92,269,108,38,169,1.0,250.0,169.0,1.0
+mahanadi,454,31,423,454,362,92,12,27,12,3,31,1.0,80.0,25.0,0.8064516129032258
+POOLED,13123,2103,11020,13123,10553,2570,1192,3284,1343,376,2102,0.9995244888254874,431.0,,

@@ -1,0 +1,8 @@
+basin,eligible,train_le_2012,test_gt_2012,D1_train,D1_test,lolo_test_n,lolo_train_n,events_with_next_assessable_event,min_year,max_year,n_years,negative_control_permutation_feasible,negative_control_future_state_feasible
+godavari,1400,600,800,118,156,1400,11723.0,439,2002,2019,18,True,True
+kaveri,4686,2338,2348,334,354,4686,8437.0,1549,2002,2019,17,True,True
+krishna,2518,1343,1175,235,166,2518,10605.0,843,2002,2019,17,True,True
+narmada,2621,1550,1071,286,254,2621,10502.0,747,2002,2019,18,True,True
+sabarmati,1444,736,708,129,40,1444,11679.0,586,2002,2018,13,True,True
+mahanadi,454,260,194,18,13,454,12669.0,88,2002,2019,15,True,False
+POOLED,13123,6827,6296,1120,983,13123,,4252,2002,2019,18,True,True

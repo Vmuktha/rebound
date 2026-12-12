@@ -1,0 +1,2 @@
+test,n_test,observed_delta_auc,permutations,perm_mean,perm_sd,perm_p_two_sided,observed_percentile,interpretation
+permutation_D_within_basin,6180,0.001964569482423184,200,-0.00042148529142704285,0.001373720211629502,0.15,0.96,null distribution; D should not beat its own permutation systematically

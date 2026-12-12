@@ -1,0 +1,2 @@
+basin,model,term,estimate,odds_ratio,bootstrap_draws,ci_low_log_odds,ci_high_log_odds,ci_low_odds_ratio,ci_high_odds_ratio,n,n_clusters,converged,role,note
+POOLED,ordered_logit_gap,D,-0.024473053944734733,0.9758239831711223,200,-0.13451017086929795,0.08685721617415065,0.8741439880271086,1.0907409284363878,7137,5112,True,primary,"ordinal logit of gap 0-4 on D, S and D×S with basin FE; cluster bootstrap CI; OLS is sensitivity"

@@ -1,0 +1,2 @@
+n_eligible_with_next_assessable,n_with_both_next_D_and_current_outcome,n_exact_complement,n_mismatch,exact_complement_share,interpretation
+4252,4252,4252,0,1.0,"next_D is mechanically 1 - current NDVI recovery; use as a leakage positive control, not a placebo"

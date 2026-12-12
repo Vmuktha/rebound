@@ -1,0 +1,22 @@
+basin,indicator,outcome,n_D1,n_D0,rate_D1,rate_D0,risk_difference,risk_ratio,note
+godavari,ndvi,non_recovery,274,1126,0.2883211678832117,0.2602131438721137,0.02810802401109802,1.1080192322064724,descriptive crude contrast; not an inferential or causal estimate
+godavari,lst,non_recovery,274,1126,0.16423357664233573,0.20337477797513326,-0.039141201332797526,0.8075415165906986,descriptive crude contrast; not an inferential or causal estimate
+godavari,soil_moisture,non_recovery,274,1126,0.1021897810218978,0.1669626998223801,-0.0647729188004823,0.6120515608013666,descriptive crude contrast; not an inferential or causal estimate
+kaveri,ndvi,non_recovery,688,3998,0.1816860465116279,0.16258129064532267,0.019104755866305223,1.1175089445438282,descriptive crude contrast; not an inferential or causal estimate
+kaveri,lst,non_recovery,688,3998,0.16133720930232553,0.15682841420710358,0.004508795095221951,1.028749860910203,descriptive crude contrast; not an inferential or causal estimate
+kaveri,soil_moisture,non_recovery,688,3998,0.23982558139534882,0.25162581290645325,-0.011800231511104431,0.9531040501178971,descriptive crude contrast; not an inferential or causal estimate
+krishna,ndvi,non_recovery,401,2117,0.2119700748129676,0.22012281530467648,-0.008152740491708887,0.9629627647619148,descriptive crude contrast; not an inferential or causal estimate
+krishna,lst,non_recovery,401,2117,0.21695760598503744,0.19744922059518188,0.019508385389855554,1.0988020379672827,descriptive crude contrast; not an inferential or causal estimate
+krishna,soil_moisture,non_recovery,401,2117,0.19700748129675816,0.2196504487482286,-0.02264296745147043,0.8969136299037357,descriptive crude contrast; not an inferential or causal estimate
+narmada,ndvi,non_recovery,540,2081,0.26296296296296295,0.24843825084094184,0.01452471212202111,1.0584640733576904,descriptive crude contrast; not an inferential or causal estimate
+narmada,lst,non_recovery,540,2081,0.2314814814814815,0.29985583853916387,-0.06837435705768236,0.7719759021842356,descriptive crude contrast; not an inferential or causal estimate
+narmada,soil_moisture,non_recovery,540,2081,0.1518518518518519,0.14992791926958193,0.0019239325822699715,1.0128323836657174,descriptive crude contrast; not an inferential or causal estimate
+sabarmati,ndvi,non_recovery,169,1275,0.15384615384615385,0.07450980392156858,0.07933634992458527,2.064777327935224,descriptive crude contrast; not an inferential or causal estimate
+sabarmati,lst,non_recovery,169,1275,0.1952662721893491,0.2109803921568627,-0.015714119967513596,0.9255185763621567,descriptive crude contrast; not an inferential or causal estimate
+sabarmati,soil_moisture,non_recovery,169,1275,0.09467455621301779,0.23215686274509806,-0.13748230653208027,0.40780425395810027,descriptive crude contrast; not an inferential or causal estimate
+mahanadi,ndvi,non_recovery,31,423,0.4193548387096774,0.18676122931442085,0.23259360939525653,2.2454062882809303,descriptive crude contrast; not an inferential or causal estimate
+mahanadi,lst,non_recovery,31,423,0.4193548387096774,0.29314420803782504,0.12621063067185234,1.4305411030176898,descriptive crude contrast; not an inferential or causal estimate
+mahanadi,soil_moisture,non_recovery,31,423,0.6451612903225806,0.39952718676122934,0.2456341035613513,1.6148119870204236,descriptive crude contrast; not an inferential or causal estimate
+POOLED,ndvi,non_recovery,2103,11020,0.22349025202092254,0.19056261343012704,0.032927638590795505,1.1727917034621744,descriptive crude contrast; not an inferential or causal estimate
+POOLED,lst,non_recovery,2103,11020,0.1968616262482168,0.20789473684210524,-0.011033110593888451,0.9469293414471188,descriptive crude contrast; not an inferential or causal estimate
+POOLED,soil_moisture,non_recovery,2103,11020,0.18544935805991436,0.2210526315789474,-0.03560327351903303,0.838937572175803,descriptive crude contrast; not an inferential or causal estimate

@@ -1,0 +1,7 @@
+design,indicator,n_exposed,n_unexposed,baseline_non_recovery_rate,mdd_two_sided_alpha_0.05_power_0.80,note
+between_grid_pooled,ndvi,2103,11020,0.1958393659986284,0.02645643788309766,"two-proportion arithmetic; ignores clustering, matching and multiplicity"
+within_grid_caliper_1to1,ndvi,376,376,0.1958393659986284,0.08108608168799636,approximate 1:1 paired size; ignores within-grid correlation
+between_grid_pooled,lst,2103,11020,0.20612664787015167,0.026968242861294626,"two-proportion arithmetic; ignores clustering, matching and multiplicity"
+within_grid_caliper_1to1,lst,376,376,0.20612664787015167,0.08265470783690493,approximate 1:1 paired size; ignores within-grid correlation
+between_grid_pooled,soil_moisture,2103,11020,0.21534710051055395,0.02740427231337462,"two-proportion arithmetic; ignores clustering, matching and multiplicity"
+within_grid_caliper_1to1,soil_moisture,376,376,0.21534710051055395,0.08399109030554854,approximate 1:1 paired size; ignores within-grid correlation

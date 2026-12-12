@@ -1,0 +1,2 @@
+n_events,n_D1,n_D0,n_grids,exposed_completion,control_completion,risk_difference,ci_low,ci_high,p_value,bootstrap_draws
+13123,2103,11020,7531,0.7765097479790775,0.809437386569873,-0.032927638590795505,-0.053206491706260586,-0.013536619721869751,0.001,2000

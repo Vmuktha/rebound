@@ -1,0 +1,635 @@
+{
+  "generated_utc": "2026-12-11T08:25:40.576348+00:00",
+  "extension": "implementation_v1_1",
+  "runtime_seconds": 77.3,
+  "seed": 20261211,
+  "bootstrap_draws": 2000,
+  "immutable_v1": {
+    "manifest": "results/research_extensions/recovery_memory/implementation_v1/sha256_manifest.json",
+    "n_outputs": 53,
+    "missing": [],
+    "mismatches": [],
+    "immutable": true
+  },
+  "within_grid_pairs": {
+    "n_pairs": 363,
+    "n_exposed_events": 363,
+    "n_control_events": 363,
+    "n_unique_grids": 358,
+    "n_discordant_pairs": 141,
+    "exposed_completion": 0.8512396694214877,
+    "control_completion": 0.628099173553719
+  },
+  "within_grid_adjusted": [
+    {
+      "model": "Model 0",
+      "risk_difference": 0.2231404958677686,
+      "ci_low": 0.1620768101761252,
+      "ci_high": 0.2841225626740947,
+      "p_value": 0.0,
+      "conditional_logit_or": 3.6999999979502802,
+      "conditional_logit_ci_low": 2.5249999991837506,
+      "conditional_logit_ci_high": 5.761904756265762,
+      "analytic_twoway_ci_low": 0.13775142600163387,
+      "analytic_twoway_ci_high": 0.30852956573390333,
+      "max_abs_smd_matched_sample": 0.17525183578438425,
+      "r2_within": 0.12818709337084588,
+      "condition_number": 1.0
+    },
+    {
+      "model": "Model 1",
+      "risk_difference": 0.22100239983222916,
+      "ci_low": 0.16015014210163506,
+      "ci_high": 0.2808485216067343,
+      "p_value": 0.0,
+      "conditional_logit_or": 4.6983961809727806,
+      "conditional_logit_ci_low": 2.9991852202348137,
+      "conditional_logit_ci_high": 11.535316433919625,
+      "analytic_twoway_ci_low": 0.13239108686210427,
+      "analytic_twoway_ci_high": 0.30961371280235406,
+      "max_abs_smd_matched_sample": 0.17525183578438425,
+      "r2_within": 0.1338683136049832,
+      "condition_number": 2640.1415824824608
+    },
+    {
+      "model": "Model 2",
+      "risk_difference": 0.22447635724678533,
+      "ci_low": 0.16368536314686935,
+      "ci_high": 0.28432921088781477,
+      "p_value": 0.0,
+      "conditional_logit_or": 5.336149496534699,
+      "conditional_logit_ci_low": 3.197530443608018,
+      "conditional_logit_ci_high": 16.38343906396118,
+      "analytic_twoway_ci_low": 0.13612830579202867,
+      "analytic_twoway_ci_high": 0.312824408701542,
+      "max_abs_smd_matched_sample": 0.17525183578438425,
+      "r2_within": 0.1355433453601116,
+      "condition_number": 95555.58172091332
+    },
+    {
+      "model": "Model 3",
+      "risk_difference": 0.2231935385576916,
+      "ci_low": 0.15876658331461946,
+      "ci_high": 0.28938142616420354,
+      "p_value": 0.0,
+      "conditional_logit_or": 5.235735576559333,
+      "conditional_logit_ci_low": 3.2286565728724934,
+      "conditional_logit_ci_high": 17.097477873349817,
+      "analytic_twoway_ci_low": 0.13521067384520802,
+      "analytic_twoway_ci_high": 0.3111764032701752,
+      "max_abs_smd_matched_sample": 0.17525183578438425,
+      "r2_within": 0.14714748678552503,
+      "condition_number": 95761.52338821397
+    }
+  ],
+  "naive_pooled": {
+    "n_events": 13123,
+    "n_D1": 2103,
+    "n_D0": 11020,
+    "n_grids": 7531,
+    "exposed_completion": 0.7765097479790775,
+    "control_completion": 0.809437386569873,
+    "risk_difference": -0.032927638590795505,
+    "ci_low": -0.053206491706260586,
+    "ci_high": -0.013536619721869751,
+    "p_value": 0.001,
+    "bootstrap_draws": 2000
+  },
+  "time_to_recovery_verification": [
+    {
+      "quantity": "discrete_time_hazard_or",
+      "v1": 1.9976187478303389,
+      "reproduced": 1.9976187478303389,
+      "match": true,
+      "interpretation": "Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+    },
+    {
+      "quantity": "ci_low",
+      "v1": 1.637934768176556,
+      "reproduced": 1.6379347681765561,
+      "match": true,
+      "interpretation": "Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+    },
+    {
+      "quantity": "ci_high",
+      "v1": 2.4362879030437123,
+      "reproduced": 2.4362879030437123,
+      "match": true,
+      "interpretation": "Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+    },
+    {
+      "quantity": "n_pairs_complete",
+      "v1": 363.0,
+      "reproduced": 363.0,
+      "match": true,
+      "interpretation": "Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+    },
+    {
+      "quantity": "censored_exposed",
+      "v1": 54.0,
+      "reproduced": 54.0,
+      "match": true,
+      "interpretation": "Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+    },
+    {
+      "quantity": "censored_control",
+      "v1": 135.0,
+      "reproduced": 135.0,
+      "match": true,
+      "interpretation": "Discrete-time hazard odds ratio per month (months 2-6), not an odds ratio of cumulative recovery; non-recovery is administratively censored at month 6."
+    }
+  ],
+  "decomposition": [
+    {
+      "comparison": "Naive pooled D1 vs D0",
+      "estimand": "unmatched difference across all eligible events",
+      "analysis_set": "all_eligible",
+      "model": "None",
+      "n_events": 13123,
+      "n_pairs": 0,
+      "n_unique_grids": 7531,
+      "covariates": "none",
+      "max_abs_smd_matched_sample": 0.10010682084959457,
+      "risk_difference": -0.032927638590795505,
+      "ci_low": -0.053206491706260586,
+      "ci_high": -0.013536619721869751,
+      "p_value": 0.001,
+      "conditional_logit_or": NaN,
+      "conditional_logit_ci_low": NaN,
+      "conditional_logit_ci_high": NaN,
+      "interpretation_limitations": "Unadjusted; D1 events differ in severity, duration, timing and grid. Not a matched contrast and not causal."
+    },
+    {
+      "comparison": "Between-grid matched, unadjusted",
+      "estimand": "same-basin different-grid twin droughts; compares distinct locations",
+      "analysis_set": "A2_between_primary",
+      "model": "Model 0",
+      "n_events": 4062,
+      "n_pairs": 2031,
+      "n_unique_grids": 1822,
+      "covariates": "none",
+      "max_abs_smd_matched_sample": 0.07871000156535995,
+      "risk_difference": -0.02658788774002955,
+      "ci_low": -0.04970533623520471,
+      "ci_high": -0.00048053228191234155,
+      "p_value": 0.05,
+      "conditional_logit_or": 0.8512396694297013,
+      "conditional_logit_ci_low": 0.7293405798971435,
+      "conditional_logit_ci_high": 0.9941214711790842,
+      "interpretation_limitations": "Different grids within the same basin; grid-invariant differences are not absorbed. Balance is close to the 0.10 target but unmeasured spatial confounding remains."
+    },
+    {
+      "comparison": "Within-grid matched, unadjusted",
+      "estimand": "same-grid twin droughts; grid-invariant confounders absorbed by pair fixed effects",
+      "analysis_set": "A1_within_primary",
+      "model": "Model 0",
+      "n_events": 726,
+      "n_pairs": 363,
+      "n_unique_grids": 358,
+      "covariates": "none",
+      "max_abs_smd_matched_sample": 0.17525183578438425,
+      "risk_difference": 0.2231404958677686,
+      "ci_low": 0.1620768101761252,
+      "ci_high": 0.2841225626740947,
+      "p_value": 0.0,
+      "conditional_logit_or": 3.6999999979502802,
+      "conditional_logit_ci_low": 2.5249999991837506,
+      "conditional_logit_ci_high": 5.761904756265762,
+      "interpretation_limitations": "Same physical grid on both sides, but the matched sample is unbalanced on duration, gap and year; the contrast is restricted to grids with both D levels."
+    },
+    {
+      "comparison": "Within-grid adjusted, Model 1",
+      "estimand": "same-grid twin droughts; grid-invariant confounders absorbed by pair fixed effects",
+      "analysis_set": "A1_within_primary",
+      "model": "Model 1",
+      "n_events": 726,
+      "n_pairs": 363,
+      "n_unique_grids": 358,
+      "covariates": "stress_duration_months;year;S_z;month_start",
+      "max_abs_smd_matched_sample": 0.17525183578438425,
+      "risk_difference": 0.22100239983222916,
+      "ci_low": 0.16015014210163506,
+      "ci_high": 0.2808485216067343,
+      "p_value": 0.0,
+      "conditional_logit_or": 4.6983961809727806,
+      "conditional_logit_ci_low": 2.9991852202348137,
+      "conditional_logit_ci_high": 11.535316433919625,
+      "interpretation_limitations": "Adjusts measured current-event duration, year, severity and season. Does not fix unmeasured time-varying confounding or the selected, unbalanced pair sample."
+    },
+    {
+      "comparison": "Within-grid adjusted, Model 2",
+      "estimand": "same-grid twin droughts; grid-invariant confounders absorbed by pair fixed effects",
+      "analysis_set": "A1_within_primary",
+      "model": "Model 2",
+      "n_events": 726,
+      "n_pairs": 363,
+      "n_unique_grids": 358,
+      "covariates": "stress_duration_months;year;S_z;month_start;gap_months",
+      "max_abs_smd_matched_sample": 0.17525183578438425,
+      "risk_difference": 0.22447635724678533,
+      "ci_low": 0.16368536314686935,
+      "ci_high": 0.28432921088781477,
+      "p_value": 0.0,
+      "conditional_logit_or": 5.336149496534699,
+      "conditional_logit_ci_low": 3.197530443608018,
+      "conditional_logit_ci_high": 16.38343906396118,
+      "interpretation_limitations": "Adds inter-event gap. Gap may lie on the inherited-state/event-timing pathway, so this changes the estimand toward a direct contrast and is not a clean confounder adjustment."
+    },
+    {
+      "comparison": "Preferred all-pairs, unadjusted",
+      "estimand": "one pair per exposed event; mixture of within- and between-grid pairs",
+      "analysis_set": "A_all_primary",
+      "model": "Model 0",
+      "n_events": 4074,
+      "n_pairs": 2037,
+      "n_unique_grids": 1826,
+      "covariates": "none",
+      "max_abs_smd_matched_sample": 0.05427351254491999,
+      "risk_difference": 0.003436426116838488,
+      "ci_low": -0.022102432625517105,
+      "ci_high": 0.028966659895383665,
+      "p_value": 0.796,
+      "conditional_logit_or": 1.0199999999988576,
+      "conditional_logit_ci_low": 0.8746666666733611,
+      "conditional_logit_ci_high": 1.1790203186492727,
+      "interpretation_limitations": "Mixture of within- and between-grid pairs, dominated by between-grid pairs. It is the pre-specified preferred set but is not a single homogeneous design."
+    }
+  ],
+  "patterns": {
+    "denominator": 13123,
+    "all_recovered": 7137,
+    "counts": [
+      {
+        "pattern": "all_recovered",
+        "n": 7137,
+        "pct_of_eligible": 0.5438543016078641,
+        "risk_difference_D1_minus_D0": 0.025070614703910143
+      },
+      {
+        "pattern": "none_recovered",
+        "n": 349,
+        "pct_of_eligible": 0.02659452869008611,
+        "risk_difference_D1_minus_D0": 0.006269412031727213
+      },
+      {
+        "pattern": "ndvi_only",
+        "n": 346,
+        "pct_of_eligible": 0.02636592242627448,
+        "risk_difference_D1_minus_D0": -0.01327729032848243
+      },
+      {
+        "pattern": "lst_only",
+        "n": 345,
+        "pct_of_eligible": 0.02628972033833727,
+        "risk_difference_D1_minus_D0": 0.008897409542844764
+      },
+      {
+        "pattern": "sm_only",
+        "n": 726,
+        "pct_of_eligible": 0.055322715842414084,
+        "risk_difference_D1_minus_D0": 0.003202925903967452
+      },
+      {
+        "pattern": "ndvi_lst",
+        "n": 1786,
+        "pct_of_eligible": 0.13609692905585613,
+        "risk_difference_D1_minus_D0": -0.0374928047651225
+      },
+      {
+        "pattern": "ndvi_sm",
+        "n": 1284,
+        "pct_of_eligible": 0.09784348091137697,
+        "risk_difference_D1_minus_D0": -0.007228158201100662
+      },
+      {
+        "pattern": "lst_sm",
+        "n": 1150,
+        "pct_of_eligible": 0.0876324011277909,
+        "risk_difference_D1_minus_D0": 0.014557891112256013
+      }
+    ],
+    "reconciliation": [
+      {
+        "pattern": "all_recovered",
+        "v1_n": 7137,
+        "adjudication_n": 7137,
+        "match": true
+      },
+      {
+        "pattern": "none_recovered",
+        "v1_n": 349,
+        "adjudication_n": 349,
+        "match": true
+      },
+      {
+        "pattern": "ndvi_only",
+        "v1_n": 346,
+        "adjudication_n": 346,
+        "match": true
+      },
+      {
+        "pattern": "lst_only",
+        "v1_n": 345,
+        "adjudication_n": 345,
+        "match": true
+      },
+      {
+        "pattern": "sm_only",
+        "v1_n": 726,
+        "adjudication_n": 726,
+        "match": true
+      },
+      {
+        "pattern": "ndvi_lst",
+        "v1_n": 1786,
+        "adjudication_n": 1786,
+        "match": true
+      },
+      {
+        "pattern": "ndvi_sm",
+        "v1_n": 1284,
+        "adjudication_n": 1284,
+        "match": true
+      },
+      {
+        "pattern": "lst_sm",
+        "v1_n": 1150,
+        "adjudication_n": 1150,
+        "match": true
+      },
+      {
+        "pattern": "TOTAL",
+        "v1_n": 13123,
+        "adjudication_n": 13123,
+        "match": true
+      }
+    ],
+    "denominator_reconciliation": [
+      {
+        "quantity": "eligible_events_all_three_flags_observed",
+        "n": 13123,
+        "note": "denominator for the eight mutually exclusive patterns"
+      },
+      {
+        "quantity": "all_three_recovered_subset",
+        "n": 7137,
+        "note": "the 7,137 all-three-recovery-time set; equals the all_recovered pattern"
+      },
+      {
+        "quantity": "not_all_three_recovered",
+        "n": 5986,
+        "note": "the other seven patterns; not part of the 7,137 all-three set"
+      },
+      {
+        "quantity": "pattern_sum",
+        "n": 13123,
+        "note": "must equal eligible events, not 7,137"
+      }
+    ],
+    "v1_multinomial_reconciliation": [
+      {
+        "pattern_vs_all_recovered": "none_recovered",
+        "term": "D",
+        "log_odds": 0.1829922209873194,
+        "std_error": 0.1428611015869224,
+        "odds_ratio": 1.2008050669666557,
+        "ci_low_odds_ratio": 0.9075465740300688,
+        "ci_high_odds_ratio": 1.5888251359373438,
+        "n": 13123,
+        "n_clusters": 7531,
+        "converged": true,
+        "model": "multinomial logit; reference = all three recovered; S, D\u00d7S, basin FE adjusted",
+        "analytic_cluster": "grid",
+        "v1_reported_odds_ratio": 1.2984057982862307,
+        "v1_ci_low": 1.003362336202413,
+        "v1_ci_high": 1.62334716100166,
+        "ratio_v1_to_identified": 1.0812794132907213,
+        "note": "v1 reported non-identified sklearn multinomial coefficients. The identified contrast is the difference from the reference-class coefficient; v1.1 recomputes it directly with the reference class fixed at zero."
+      },
+      {
+        "pattern_vs_all_recovered": "ndvi_only",
+        "term": "D",
+        "log_odds": -0.5832316751708106,
+        "std_error": 0.19265124821104432,
+        "odds_ratio": 0.5580918774811611,
+        "ci_low_odds_ratio": 0.382578589819026,
+        "ci_high_odds_ratio": 0.8141243446419273,
+        "n": 13123,
+        "n_clusters": 7531,
+        "converged": true,
+        "model": "multinomial logit; reference = all three recovered; S, D\u00d7S, basin FE adjusted",
+        "analytic_cluster": "grid",
+        "v1_reported_odds_ratio": 0.5932744119793938,
+        "v1_ci_low": 0.4203092035454389,
+        "v1_ci_high": 0.7832200907104767,
+        "ratio_v1_to_identified": 1.0630407571187421,
+        "note": "v1 reported non-identified sklearn multinomial coefficients. The identified contrast is the difference from the reference-class coefficient; v1.1 recomputes it directly with the reference class fixed at zero."
+      },
+      {
+        "pattern_vs_all_recovered": "lst_only",
+        "term": "D",
+        "log_odds": 0.2732071047359851,
+        "std_error": 0.1407689584141384,
+        "odds_ratio": 1.3141723879681486,
+        "ci_low_odds_ratio": 0.9973086443121061,
+        "ci_high_odds_ratio": 1.7317097120812972,
+        "n": 13123,
+        "n_clusters": 7531,
+        "converged": true,
+        "model": "multinomial logit; reference = all three recovered; S, D\u00d7S, basin FE adjusted",
+        "analytic_cluster": "grid",
+        "v1_reported_odds_ratio": 1.415071667128516,
+        "v1_ci_low": 1.1439196751453384,
+        "v1_ci_high": 1.7490775821767626,
+        "ratio_v1_to_identified": 1.0767778109509427,
+        "note": "v1 reported non-identified sklearn multinomial coefficients. The identified contrast is the difference from the reference-class coefficient; v1.1 recomputes it directly with the reference class fixed at zero."
+      },
+      {
+        "pattern_vs_all_recovered": "sm_only",
+        "term": "D",
+        "log_odds": -0.09553455095309756,
+        "std_error": 0.10729552903711718,
+        "odds_ratio": 0.9088869582005009,
+        "ci_low_odds_ratio": 0.7365118721158567,
+        "ci_high_odds_ratio": 1.1216051418340391,
+        "n": 13123,
+        "n_clusters": 7531,
+        "converged": true,
+        "model": "multinomial logit; reference = all three recovered; S, D\u00d7S, basin FE adjusted",
+        "analytic_cluster": "grid",
+        "v1_reported_odds_ratio": 0.9803117269103968,
+        "v1_ci_low": 0.7876716820831162,
+        "v1_ci_high": 1.1648786459923797,
+        "ratio_v1_to_identified": 1.0785848757818126,
+        "note": "v1 reported non-identified sklearn multinomial coefficients. The identified contrast is the difference from the reference-class coefficient; v1.1 recomputes it directly with the reference class fixed at zero."
+      },
+      {
+        "pattern_vs_all_recovered": "ndvi_lst",
+        "term": "D",
+        "log_odds": -0.2793219298836016,
+        "std_error": 0.0784650891256407,
+        "odds_ratio": 0.7562963896113216,
+        "ci_low_odds_ratio": 0.6484887140011257,
+        "ci_high_odds_ratio": 0.8820264972847731,
+        "n": 13123,
+        "n_clusters": 7531,
+        "converged": true,
+        "model": "multinomial logit; reference = all three recovered; S, D\u00d7S, basin FE adjusted",
+        "analytic_cluster": "grid",
+        "v1_reported_odds_ratio": 0.8190392604887835,
+        "v1_ci_low": 0.7267067632959792,
+        "v1_ci_high": 0.9514169041757092,
+        "ratio_v1_to_identified": 1.082960690728283,
+        "note": "v1 reported non-identified sklearn multinomial coefficients. The identified contrast is the difference from the reference-class coefficient; v1.1 recomputes it directly with the reference class fixed at zero."
+      },
+      {
+        "pattern_vs_all_recovered": "ndvi_sm",
+        "term": "D",
+        "log_odds": -0.14479411573640846,
+        "std_error": 0.08591559034162205,
+        "odds_ratio": 0.8652004059232321,
+        "ci_low_odds_ratio": 0.7311142208860477,
+        "ci_high_odds_ratio": 1.0238779673886262,
+        "n": 13123,
+        "n_clusters": 7531,
+        "converged": true,
+        "model": "multinomial logit; reference = all three recovered; S, D\u00d7S, basin FE adjusted",
+        "analytic_cluster": "grid",
+        "v1_reported_odds_ratio": 0.936806836479336,
+        "v1_ci_low": 0.7906764092459458,
+        "v1_ci_high": 1.105074417133591,
+        "ratio_v1_to_identified": 1.0827628258908346,
+        "note": "v1 reported non-identified sklearn multinomial coefficients. The identified contrast is the difference from the reference-class coefficient; v1.1 recomputes it directly with the reference class fixed at zero."
+      },
+      {
+        "pattern_vs_all_recovered": "lst_sm",
+        "term": "D",
+        "log_odds": 0.04958072603703488,
+        "std_error": 0.08296720712725618,
+        "odds_ratio": 1.0508304181662012,
+        "ci_low_odds_ratio": 0.8931220691863119,
+        "ci_high_odds_ratio": 1.2363870582096204,
+        "n": 13123,
+        "n_clusters": 7531,
+        "converged": true,
+        "model": "multinomial logit; reference = all three recovered; S, D\u00d7S, basin FE adjusted",
+        "analytic_cluster": "grid",
+        "v1_reported_odds_ratio": 1.1309465427058718,
+        "v1_ci_low": 0.9606735753868992,
+        "v1_ci_high": 1.337699621019933,
+        "ratio_v1_to_identified": 1.0762407741103277,
+        "note": "v1 reported non-identified sklearn multinomial coefficients. The identified contrast is the difference from the reference-class coefficient; v1.1 recomputes it directly with the reference class fixed at zero."
+      }
+    ]
+  },
+  "all_three_ordering": {
+    "denominator": 7137,
+    "summary": [
+      {
+        "summary": "NDVI strictly earlier than both LST and SM",
+        "n": 722,
+        "denominator_all3": 7137,
+        "pct": 0.10116295362197002,
+        "categories": "ndvi_lt_lst_lt_sm;ndvi_lt_sm_lt_lst"
+      },
+      {
+        "summary": "NDVI tied for earliest (with LST or SM)",
+        "n": 2116,
+        "denominator_all3": 7137,
+        "pct": 0.2964831161552473,
+        "categories": "ndvi_lst_tie_before_sm;ndvi_sm_tie_before_lst"
+      },
+      {
+        "summary": "SM strictly later than both NDVI and LST",
+        "n": 577,
+        "denominator_all3": 7137,
+        "pct": 0.08084629396104806,
+        "categories": "lst_lt_ndvi_lt_sm;ndvi_lt_lst_lt_sm"
+      },
+      {
+        "summary": "SM tied for latest (with NDVI or LST)",
+        "n": 536,
+        "denominator_all3": 7137,
+        "pct": 0.07510158329830462,
+        "categories": "lst_sm_tie_after_ndvi;ndvi_sm_tie_after_lst"
+      },
+      {
+        "summary": "NDVI earlier than or tied with SM",
+        "n": 3374,
+        "denominator_all3": 7137,
+        "pct": 0.4727476530755219,
+        "categories": "lst_sm_tie_after_ndvi;ndvi_lst_tie_before_sm;ndvi_lt_lst_lt_sm;ndvi_lt_sm_lt_lst;ndvi_sm_tie_after_lst;ndvi_sm_tie_before_lst"
+      },
+      {
+        "summary": "All three indicators same month",
+        "n": 1323,
+        "denominator_all3": 7137,
+        "pct": 0.1853720050441362,
+        "categories": "all_equal"
+      },
+      {
+        "summary": "At least one tie (any two or all three)",
+        "n": 5192,
+        "denominator_all3": 7137,
+        "pct": 0.7274765307552192,
+        "categories": "all_equal;lst_sm_tie_after_ndvi;lst_sm_tie_before_ndvi;ndvi_lst_tie_after_sm;ndvi_lst_tie_before_sm;ndvi_sm_tie_after_lst;ndvi_sm_tie_before_lst"
+      }
+    ],
+    "reconciliation": [
+      {
+        "check": "all_three_ordering_total",
+        "expected": 7137,
+        "observed": 7137,
+        "match": true
+      },
+      {
+        "check": "all_three_distinct_categories",
+        "expected": 13,
+        "observed": 13,
+        "match": true
+      },
+      {
+        "check": "godavari_ordering_total",
+        "expected": 799,
+        "observed": 799,
+        "match": true
+      },
+      {
+        "check": "kaveri_ordering_total",
+        "expected": 2610,
+        "observed": 2610,
+        "match": true
+      },
+      {
+        "check": "krishna_ordering_total",
+        "expected": 1330,
+        "observed": 1330,
+        "match": true
+      },
+      {
+        "check": "narmada_ordering_total",
+        "expected": 1344,
+        "observed": 1344,
+        "match": true
+      },
+      {
+        "check": "sabarmati_ordering_total",
+        "expected": 844,
+        "observed": 844,
+        "match": true
+      },
+      {
+        "check": "mahanadi_ordering_total",
+        "expected": 210,
+        "observed": 210,
+        "match": true
+      }
+    ]
+  },
+  "notes": [
+    "All estimates are associational; no causal or mechanistic claim is made.",
+    "The eight patterns are defined on all 13,123 eligible events; the 7,137 all-three set is the all_recovered pattern.",
+    "No within-grid 0.50 SD or 1:3 sensitivity pair set exists in v1; between-grid sensitivities are labelled as such.",
+    "v1 multinomial ORs used non-identified sklearn coefficients; identified contrasts are recomputed here."
+  ]
+}

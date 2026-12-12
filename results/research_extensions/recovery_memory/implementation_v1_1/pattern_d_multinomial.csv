@@ -1,0 +1,8 @@
+pattern_vs_all_recovered,term,log_odds,std_error,odds_ratio,ci_low_odds_ratio,ci_high_odds_ratio,n,n_clusters,converged,model,analytic_cluster
+none_recovered,D,0.1829922209873194,0.1428611015869224,1.2008050669666557,0.9075465740300688,1.5888251359373438,13123,7531,True,"multinomial logit; reference = all three recovered; S, D×S, basin FE adjusted",grid
+ndvi_only,D,-0.5832316751708106,0.19265124821104432,0.5580918774811611,0.382578589819026,0.8141243446419273,13123,7531,True,"multinomial logit; reference = all three recovered; S, D×S, basin FE adjusted",grid
+lst_only,D,0.2732071047359851,0.1407689584141384,1.3141723879681486,0.9973086443121061,1.7317097120812972,13123,7531,True,"multinomial logit; reference = all three recovered; S, D×S, basin FE adjusted",grid
+sm_only,D,-0.09553455095309756,0.10729552903711718,0.9088869582005009,0.7365118721158567,1.1216051418340391,13123,7531,True,"multinomial logit; reference = all three recovered; S, D×S, basin FE adjusted",grid
+ndvi_lst,D,-0.2793219298836016,0.0784650891256407,0.7562963896113216,0.6484887140011257,0.8820264972847731,13123,7531,True,"multinomial logit; reference = all three recovered; S, D×S, basin FE adjusted",grid
+ndvi_sm,D,-0.14479411573640846,0.08591559034162205,0.8652004059232321,0.7311142208860477,1.0238779673886262,13123,7531,True,"multinomial logit; reference = all three recovered; S, D×S, basin FE adjusted",grid
+lst_sm,D,0.04958072603703488,0.08296720712725618,1.0508304181662012,0.8931220691863119,1.2363870582096204,13123,7531,True,"multinomial logit; reference = all three recovered; S, D×S, basin FE adjusted",grid

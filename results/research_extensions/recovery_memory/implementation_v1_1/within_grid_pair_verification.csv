@@ -1,0 +1,14 @@
+check,expected,observed,match
+pair_count,363,363,True
+unique_pair_ids,363,363,True
+unique_exposed_events,363,363,True
+unique_control_events,363,363,True
+unique_grids,358,358,True
+exposed_completion,309,309,True
+control_completion,228,228,True
+discordant_pairs,141,141,True
+exposed_only_discordant,111,111,True
+control_only_discordant,30,30,True
+unadjusted_risk_difference,0.2231404958677686,0.2231404958677686,True
+exposed_outcome_matches_event_history,True,True,True
+control_outcome_matches_event_history,True,True,True

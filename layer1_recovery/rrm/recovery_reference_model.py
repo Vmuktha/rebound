@@ -44,7 +44,8 @@ def compute_recovery_baseline(df):
             "median": median,
             "iqr": iqr,
             "low": median - GAMMA * iqr,
-            "high": median + GAMMA * iqr
+            "high": median + GAMMA * iqr,
+            "n": len(vals)
         }
 
     return baseline

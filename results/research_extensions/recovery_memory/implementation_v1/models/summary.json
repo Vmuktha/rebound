@@ -1,0 +1,43 @@
+{
+  "events_total": 102294,
+  "eligible": 13123,
+  "D1": 2103,
+  "D0": 11020,
+  "all3": 7137,
+  "matched": {
+    "A_all_primary": {
+      "pairs": 2037,
+      "unique_exposed_events": 2037
+    },
+    "A1_within_primary": {
+      "pairs": 363,
+      "unique_exposed_events": 363
+    },
+    "A2_between_primary": {
+      "pairs": 2031,
+      "unique_exposed_events": 2031
+    },
+    "A2_sens_caliper_0.50": {
+      "pairs": 2059,
+      "unique_exposed_events": 2059
+    },
+    "A2_sens_1to3_replacement": {
+      "pairs": 6015,
+      "unique_exposed_events": 2058
+    }
+  },
+  "within_pairs": 363,
+  "within_unique_grids": 358,
+  "between_pairs": 2031,
+  "between_unmatched": 72,
+  "temporal_train": 6827,
+  "temporal_test": 6296,
+  "phase_space_events": 7137,
+  "phase_space_gap_free": 5281,
+  "runtime_seconds": 792.7,
+  "software": {
+    "python": "3.10.14",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  }
+}

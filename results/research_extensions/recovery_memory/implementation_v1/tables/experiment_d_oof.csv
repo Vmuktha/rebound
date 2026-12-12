@@ -1,0 +1,2 @@
+analysis,outcome,metric,n_test,baseline,extended,delta,delta_ci_low,delta_ci_high,baseline_brier,extended_brier,baseline_calibration_slope,extended_calibration_slope,baseline_calibration_intercept,extended_calibration_intercept
+LOBO_pooled_out_of_fold,recovery_achieved_ndvi,auc,12981,0.5946175498273665,0.5962562270299474,0.0016386772025809293,0.0005965687274570642,0.00288053645729597,0.1606375482111058,0.16033516362628394,0.3872343221053022,0.3948961988619335,0.886975940440988,0.8747647957850354

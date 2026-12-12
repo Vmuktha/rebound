@@ -1,0 +1,8 @@
+basin,grids_stage3,grid_events,assessable,prior_known,eligible,D1_unresolved,D0_recovered,unknown_inherited,all3_recovery_time,ndvi_recovered,ndvi_not_recovered_censored,coverage
+godavari,1381,10342,4373,3239,1400,274,1126,7103,799,1028,372,available-data
+kaveri,3455,23883,11454,9168,4686,688,3998,14715,2610,3911,775,"available-data (8 soil-moisture-incomplete grids excluded, not imputed)"
+krishna,2508,17781,7091,5189,2518,401,2117,12592,1330,1967,551,available-data
+narmada,4544,33173,9655,7218,2621,540,2081,25955,1344,1962,659,available-data
+sabarmati,1631,8066,3237,2500,1444,169,1275,5566,844,1323,121,available-data
+mahanadi,1102,9049,2153,1782,454,31,423,7267,210,362,92,"limited-AOI pilot (1,102 grids); not full-basin coverage"
+POOLED,14621,102294,37963,29096,13123,2103,11020,73198,7137,10553,2570,six-basin pooled (Mahanadi pilot)

@@ -1,0 +1,119 @@
+{
+  "run_id": "layer1-v1",
+  "mode": "corrected-research",
+  "seed": 42,
+  "layer0_root": "results/corrected/phase5-v1",
+  "layer0_manifests": {
+    "mahanadi": "mahanadi-layer0-rerun/run_manifest.json",
+    "narmada": "narmada-layer0-rerun/run_manifest.json",
+    "sabarmati": "sabarmati-layer0/run_manifest.json",
+    "godavari": "godavari-layer0/run_manifest.json",
+    "krishna": "krishna-layer0/run_manifest.json",
+    "kaveri": "kaveri-layer0/run_manifest.json"
+  },
+  "indicators": ["ndvi", "lst", "soil_moisture"],
+  "manuscript_parameters": {
+    "stress_threshold_csi": 1.0,
+    "stress_offset_months": 5,
+    "recovery_window_months": 6,
+    "stable_recovery_consecutive_months": 2,
+    "rrm_envelope_median_iqr_multiplier": 0.75,
+    "rdi_epsilon": 0.05,
+    "rdi_saturation": 100.0,
+    "srri_components": ["ndvi", "lst", "soil_moisture"]
+  },
+  "parameters": {
+    "csi_threshold": 1.0,
+    "stress_offset_months": 5,
+    "tau_r": 6,
+    "k_stable": 2,
+    "rrm_gamma": 0.75,
+    "rdi_epsilon": 0.05,
+    "rdi_saturation": 100.0,
+    "baseline_min_samples": 8,
+    "false_recovery_lookahead_months": 3,
+    "degradation_window_months": 4,
+    "degradation_slope_threshold": -0.01,
+    "srri_missing_policy": "propagate",
+    "srri_min_components": 3,
+    "event_assessability_require_post_window_followup": true
+  },
+  "scientific_choices": {
+    "rdi_input_and_direction": "RDI is computed from raw NDVI, LST and soil-moisture values. The RRM envelope is symmetric, so deviations both below and above the envelope count as debt.",
+    "rdi_interpretation": "Positive RDI is a symmetric deviation from the raw-indicator envelope and is not automatically equivalent to one-sided ecological stress. For NDVI, above-envelope greenness can contribute debt; for LST, below-envelope coolness can contribute debt; for soil moisture, above-envelope wetness can contribute debt.",
+    "srri_outside_recovery_window": "SRRI is zero outside a recovery window because no recovery-debt evaluation is active there. It does not prove zero ecological fragility.",
+    "basin_srri_aggregation": "Basin SRRI is an unweighted mean over grids with available SRRI. It is descriptive and its composition is affected by systematic seasonal missingness.",
+    "missing_baseline": "A month whose calendar-month RRM baseline is unavailable is reported as NaN (unknown); cumulative debt continues from the last known value. This is an explicit no-imputation assumption.",
+    "raw_classification_flags": "Grid-month raw classification flags remain integer 0/1. Event summaries add nullable assessed flags so 0 (assessed and absent) is distinguishable from NaN (not assessable)."
+  },
+  "implementation_assumptions": {
+    "baseline_min_samples": {
+      "value": 8,
+      "rationale": "Require at least eight stable observations for a calendar-month baseline while retaining most grid-months in a 20-year record.",
+      "sensitivity_options": [5, 6, 8, 10, 12]
+    },
+    "stable_historical_period": {
+      "value": "non-stress and non-recovery observations",
+      "rationale": "The manuscript does not define the baseline period; excluding stress and recovery phases prevents drought-affected values from defining normal conditions.",
+      "sensitivity_options": ["exclude stress and recovery", "exclude stress only", "rolling pre-event window"]
+    },
+    "rdi_reset_policy": {
+      "value": "event-local; resets at each new stress start and outside the recovery window",
+      "rationale": "Prevents debt from unrelated stress events from being summed, while keeping debt within one six-month window cumulative.",
+      "sensitivity_options": ["event-local", "window-local"]
+    },
+    "missing_month_policy": {
+      "value": "absent calendar months are not observations; they break continuity and never bridge stress or recovery windows",
+      "rationale": "Row-position joins or interpolation could fabricate recovery trajectories across unobserved months.",
+      "sensitivity_options": ["break continuity", "carry last observation (not used)"]
+    },
+    "missing_baseline_policy": {
+      "value": "unknown (NaN), cumulative debt continues from last known value",
+      "rationale": "A month without enough stable baseline samples cannot be called zero debt, but later known months should not restart.",
+      "sensitivity_options": ["NaN with carried cumulative debt", "drop window"]
+    },
+    "false_recovery_lookahead": {
+      "value": 3,
+      "rationale": "Three months gives a short post-recovery check without redefining the six-month recovery window. The lookahead is event-local and stops at an event change, an absent observation or an unknown envelope.",
+      "sensitivity_options": [1, 2, 3, 6]
+    },
+    "event_assessability": {
+      "value": {
+        "expected_recovery_window_months": 6,
+        "require_post_window_followup": true
+      },
+      "rationale": "An event is called assessable only when it has a stress end, a full recovery window and at least one observed non-stress month after the window. Per-failure-type assessability is reported separately, and unassessable events are never counted as successes or failures in assessed rates.",
+      "sensitivity_options": [
+        "require complete window and post-window follow-up",
+        "require complete window only"
+      ]
+    },
+    "persistent_degradation": {
+      "value": {"window_months": 4, "slope_threshold": -0.01},
+      "rationale": "Requires a sustained negative trend rather than a single-month fluctuation.",
+      "sensitivity_options": {"window_months": [3, 4, 6], "slope_threshold": [-0.005, -0.01, -0.02]}
+    },
+    "srri_missing_policy": {
+      "value": "propagate",
+      "rationale": "The historical three-indicator SRRI is an unweighted mean in which any missing component yields a missing SRRI; this avoids comparing partial and complete indices as if equivalent.",
+      "sensitivity_options": ["propagate", "available with minimum components"]
+    },
+    "grid_to_basin_srri": {
+      "value": "unweighted mean of available grid SRRI",
+      "rationale": "Matches the manuscript's simple indicator aggregation and avoids introducing area weights that are not specified.",
+      "sensitivity_options": ["unweighted mean", "area-weighted mean"]
+    }
+  },
+  "unresolved_scientific_decisions": [
+    "The manuscript does not specify the minimum stable baseline sample size.",
+    "The manuscript does not fully specify the stable historical-period selection rule.",
+    "The manuscript does not specify the RDI reset policy across successive stress events.",
+    "The manuscript does not specify missing-month behaviour for the recovery engine.",
+    "The manuscript does not specify the false-recovery lookahead.",
+    "The manuscript does not specify a persistent-degradation slope threshold or window.",
+    "The manuscript does not specify grid-to-basin SRRI aggregation.",
+    "The manuscript does not specify whether RDI uses raw or directionally aligned indicator values, nor whether both envelope directions should count as ecological debt.",
+    "The manuscript does not specify whether SRRI outside recovery windows should be zero or missing/not evaluated.",
+    "The manuscript does not specify which event set is the denominator for failure rates."
+  ]
+}
