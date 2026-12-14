@@ -99,6 +99,105 @@ The repository is organized into the following components:
 | `tests/` | Automated tests |
 | `docs/` | Technical and reproducibility documentation |
 
+## Research Frontend
+
+REBOUND includes an interactive, read-only research frontend built using Streamlit, supported by a lightweight Python API.
+
+The application provides a unified interface for exploring the research pipeline, including multi-indicator stress detection, recovery dynamics, ecological fragility regimes, and the Recovery Memory matched-event extension.
+
+The frontend is organized into the following views:
+
+| Application View | Description |
+|---|---|
+| REBOUND Overview | Research summary, pipeline status, sample statistics, and coverage limitations |
+| Layer 0 — Stress Detection | Six-basin data completeness, indicator coverage, and stress-event summaries |
+| Layer 1 — Recovery Dynamics | Recovery Reference Model, direction-aware Recovery Debt Index, and recovery-failure diagnostics |
+| Stage 3 — Fragility Regimes | Descriptive fragility regimes, curvature diagnostics, and model-based fragility surfaces |
+| Recovery Memory | Eligibility analysis, recovery patterns, matched designs, and robustness analyses |
+| Twin Event Inspector | Event-level inspection of matched exposed and control drought events |
+| Methodology & Provenance | Research methodology, data sources, scientific definitions, and limitations |
+
+### Interface Screenshots
+
+#### 1. REBOUND Overview
+
+The overview provides a consolidated entry point to the research application, displaying pipeline availability, research sample statistics, methodological structure, and basin-level coverage limitations.
+
+![REBOUND application overview](<docs/images/frontend/rebound overview.png>)
+
+#### 2. Layer 0 — Multi-Indicator Stress Detection
+
+Layer 0 aligns rainfall, NDVI, land surface temperature, and soil moisture observations to characterize environmental stress across the six study basins.
+
+The consolidated view presents basin-level data completeness, stress fractions, and stress-event counts.
+
+![Layer 0 consolidated six-basin dashboard](<docs/images/frontend/layer 0.png>)
+
+The basin inspection view provides additional information about spatial coverage, monthly observations, missing environmental measurements, and data completeness.
+
+![Layer 0 basin-level inspection](<docs/images/frontend/layer 0 - 1.png>)
+
+#### 3. Layer 1 — Recovery Dynamics
+
+Layer 1 examines post-stress ecosystem behaviour using seasonal recovery reference modelling, direction-aware recovery debt, event-level diagnostics, and recovery-failure characterization.
+
+![Layer 1 recovery dynamics dashboard](<docs/images/frontend/layer 1.png>)
+
+#### 4. Stage 3 — Ecological Fragility Regimes
+
+Stage 3 presents descriptive fragility-regime analysis, basin-level curvature diagnostics, cluster-selection results, and model-based fragility surfaces.
+
+![Stage 3 curvature and regime diagnostics](<docs/images/frontend/stage 3.png>)
+
+The basin inspection view provides additional detail on regime profiles, seeded model surfaces, and extreme-fragility incidence.
+
+![Stage 3 basin-level fragility inspection](<docs/images/frontend/stage 3 - 1.png>)
+
+#### 5. Recovery Memory — Matched Twin-Drought Analysis
+
+Recovery Memory investigates whether the recovery outcome of a preceding drought event is associated with recovery from a subsequent drought event.
+
+The interface presents event eligibility, inherited recovery states, recovery-pattern distributions, matched comparisons, adjusted estimates, and robustness analyses.
+
+![Recovery Memory eligibility and sample overview](<docs/images/frontend/recovery memory.png>)
+
+The analysis distinguishes within-grid and between-grid comparisons. Estimates are observational associations and are not interpreted as causal effects.
+
+#### 6. Twin Event Inspector
+
+The Twin Event Inspector provides an event-level interface for examining matched exposed and control drought events.
+
+It displays event identifiers, grid information, inherited recovery states, matching information, and observed environmental trajectories.
+
+![Twin Event Inspector](<docs/images/frontend/twin event.png>)
+
+### Application Characteristics
+
+- Read-only presentation of existing research outputs.
+- Basin-level and event-level exploration.
+- Explicit representation of missing observations and coverage limitations.
+- Separate presentation of stress detection, recovery dynamics, fragility analysis, and Recovery Memory.
+- Provenance information supporting interpretation of displayed results.
+- No silent imputation or fabrication of missing scientific observations.
+
+### Running the Frontend Locally
+
+Launch the application using:
+
+```bash
+bash scripts/start_app.sh
+```
+
+Open the frontend at:
+
+```text
+http://127.0.0.1:8501
+```
+
+The supporting API runs on port `8000`.
+
+The frontend is locally runnable and is not presented as a permanently hosted public application.
+
 ## Installation
 
 **Requirements:** Python 3.10–3.12
@@ -248,9 +347,18 @@ For additional implementation details, see:
 
 ## Implementation scope
 
-The current verified software release covers data ingestion, four-indicator alignment, seasonal normalization, composite stress classification, stress-event processing, and reporting.
+The repository contains a multi-stage research implementation covering:
 
-Further work is ongoing on recovery metrics, ecological fragility modelling, independent validation, structural stability, and intervention analysis.
+- Multi-indicator data alignment and stress-event characterization.
+- Seasonal recovery reference modelling and direction-aware recovery debt analysis.
+- Descriptive ecological fragility regimes and curvature diagnostics.
+- Cross-basin validation, external drought-indicator comparisons, and structural-stability analysis.
+- Recovery Memory matched-event analysis, including within-grid and between-grid designs, adjustment, and robustness checks.
+- A read-only research frontend for exploring the available analytical outputs.
+
+The research release documents methodological assumptions, data-coverage limitations, validation constraints, and the distinction between observational associations and causal interpretations.
+
+The complete raw-data-to-results release remains subject to the documented source-data availability and ingestion requirements.
 
 ## Publication
 
