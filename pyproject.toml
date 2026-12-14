@@ -16,6 +16,7 @@ dependencies = [
   "matplotlib>=3.10,<4",
   "streamlit>=1.52,<2",
   "plotly>=6.5,<7",
+  "requests>=2.32,<3",
   "xarray>=2025.6,<2026",
 ]
 
